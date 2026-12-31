@@ -1,0 +1,4112 @@
+{
+  "meta": {
+    "name": "FABA Figures (merged)",
+    "version": "1.0.0",
+    "maintainer": "dolcetheleche"
+  },
+  "characters": [
+    {
+      "id": "faba-0010-italian",
+      "name": "Il mondo secondo Tea!",
+      "description": "FABA figure 0010 (Italian). SKU: FFR13903",
+      "preview_image": "https://picsum.photos/seed/faba-0010/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0010/800"
+      ],
+      "nfc_payload": "02190530001000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0011-italian",
+      "name": "Quante domande, Tea!",
+      "description": "FABA figure 0011 (Italian). SKU: FFR13904",
+      "preview_image": "https://picsum.photos/seed/faba-0011/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0011/800"
+      ],
+      "nfc_payload": "02190530001100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0012-italian",
+      "name": "Ciao topo Tip",
+      "description": "FABA figure 0012 (Italian). SKU: FFR13901",
+      "preview_image": "https://picsum.photos/seed/faba-0012/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0012/800"
+      ],
+      "nfc_payload": "02190530001200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0013-italian",
+      "name": "Il mio amico topo Tip",
+      "description": "FABA figure 0013 (Italian). SKU: FFR13902",
+      "preview_image": "https://picsum.photos/seed/faba-0013/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0013/800"
+      ],
+      "nfc_payload": "02190530001300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0014-italian",
+      "name": "Le filastrocche della buonanotte",
+      "description": "FABA figure 0014 (Italian). SKU: FFR23905",
+      "preview_image": "https://picsum.photos/seed/faba-0014/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0014/800"
+      ],
+      "nfc_payload": "02190530001400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0015-italian",
+      "name": "Le canzoni di Ele l'elefante",
+      "description": "FABA figure 0015 (Italian). SKU: FFR30015",
+      "preview_image": "https://picsum.photos/seed/faba-0015/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0015/800"
+      ],
+      "nfc_payload": "02190530001500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0016-italian",
+      "name": "Le canzoni degli animali",
+      "description": "FABA figure 0016 (Italian). SKU: FFR34001",
+      "preview_image": "https://picsum.photos/seed/faba-0016/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0016/800"
+      ],
+      "nfc_payload": "02190530001600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0017-italian",
+      "name": "Elsa principessa dei ghiacci",
+      "description": "FABA figure 0017 (Italian). SKU: FFR11901",
+      "preview_image": "https://picsum.photos/seed/faba-0017/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0017/800"
+      ],
+      "nfc_payload": "02190530001700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0018-italian",
+      "name": "Il re leone",
+      "description": "FABA figure 0018 (Italian). SKU: FFR11902",
+      "preview_image": "https://picsum.photos/seed/faba-0018/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0018/800"
+      ],
+      "nfc_payload": "02190530001800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0019-italian",
+      "name": "La bella addormentata nel bosco",
+      "description": "FABA figure 0019 (Italian). SKU: FFR11904",
+      "preview_image": "https://picsum.photos/seed/faba-0019/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0019/800"
+      ],
+      "nfc_payload": "02190530001900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0020-italian",
+      "name": "Pinocchio",
+      "description": "FABA figure 0020 (Italian). SKU: FFR11903",
+      "preview_image": "https://picsum.photos/seed/faba-0020/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0020/800"
+      ],
+      "nfc_payload": "02190530002000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0021-italian",
+      "name": "Il mondo di Eric Carle",
+      "description": "FABA figure 0021 (Italian). SKU: FFR15001",
+      "preview_image": "https://picsum.photos/seed/faba-0021/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0021/800"
+      ],
+      "nfc_payload": "02190530002100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0022-italian",
+      "name": "Musica classica al pianoforte",
+      "description": "FABA figure 0022 (Italian). SKU: FFR30009",
+      "preview_image": "https://picsum.photos/seed/faba-0022/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0022/800"
+      ],
+      "nfc_payload": "02190530002200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0023-italian",
+      "name": "Le avventure di Pinocchio",
+      "description": "FABA figure 0023 (Italian). SKU: FFR10012",
+      "preview_image": "https://picsum.photos/seed/faba-0023/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0023/800"
+      ],
+      "nfc_payload": "02190530002300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0024-italian",
+      "name": "Coccole musicali",
+      "description": "FABA figure 0024 (Italian). SKU: FFR30010",
+      "preview_image": "https://picsum.photos/seed/faba-0024/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0024/800"
+      ],
+      "nfc_payload": "02190530002400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0025-italian",
+      "name": "Africa in musica",
+      "description": "FABA figure 0025 (Italian). SKU: FFR30011",
+      "preview_image": "https://picsum.photos/seed/faba-0025/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0025/800"
+      ],
+      "nfc_payload": "02190530002500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0026-italian",
+      "name": "Zompettando per il mondo",
+      "description": "FABA figure 0026 (Italian). SKU: FFR34004",
+      "preview_image": "https://picsum.photos/seed/faba-0026/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0026/800"
+      ],
+      "nfc_payload": "02190530002600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0027-italian",
+      "name": "Canta e balla con Nino!",
+      "description": "FABA figure 0027 (Italian). SKU: FFR34003",
+      "preview_image": "https://picsum.photos/seed/faba-0027/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0027/800"
+      ],
+      "nfc_payload": "02190530002700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0028-italian",
+      "name": "Mindfulness per bambini",
+      "description": "FABA figure 0028 (Italian). SKU: FFR40002",
+      "preview_image": "https://picsum.photos/seed/faba-0028/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0028/800"
+      ],
+      "nfc_payload": "02190530002800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0029-italian",
+      "name": "Gallina puntolina",
+      "description": "FABA figure 0029 (Italian). SKU: FFR15101",
+      "preview_image": "https://picsum.photos/seed/faba-0029/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0029/800"
+      ],
+      "nfc_payload": "02190530002900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0030-italian",
+      "name": "Crescere Serenamente",
+      "description": "FABA figure 0030 (Italian). SKU: FFR10013",
+      "preview_image": "https://picsum.photos/seed/faba-0030/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0030/800"
+      ],
+      "nfc_payload": "02190530003000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0031-italian",
+      "name": "Lily e Draghetto: educare alla gentilezza",
+      "description": "FABA figure 0031 (Italian). SKU: FFR40003",
+      "preview_image": "https://picsum.photos/seed/faba-0031/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0031/800"
+      ],
+      "nfc_payload": "02190530003100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0045-italian-english",
+      "name": "Let's sing together!",
+      "description": "FABA figure 0045 (Italian/English). SKU: FFR34002",
+      "preview_image": "https://picsum.photos/seed/faba-0045/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0045/800"
+      ],
+      "nfc_payload": "02190530004500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0046-italian",
+      "name": "Le filastrocche degli animali",
+      "description": "FABA figure 0046 (Italian). SKU: FFR23906",
+      "preview_image": "https://picsum.photos/seed/faba-0046/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0046/800"
+      ],
+      "nfc_payload": "02190530004600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0047-italian",
+      "name": "La giostra delle emozioni",
+      "description": "FABA figure 0047 (Italian). SKU: FFR44101",
+      "preview_image": "https://picsum.photos/seed/faba-0047/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0047/800"
+      ],
+      "nfc_payload": "02190530004700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0048-italian",
+      "name": "Il Segreto della famiglia Tenebrax",
+      "description": "FABA figure 0048 (Italian). SKU: FFR13601",
+      "preview_image": "https://picsum.photos/seed/faba-0048/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0048/800"
+      ],
+      "nfc_payload": "02190530004800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0049-italian",
+      "name": "Quattro topi nella giungla nera",
+      "description": "FABA figure 0049 (Italian). SKU: FFR13602",
+      "preview_image": "https://picsum.photos/seed/faba-0049/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0049/800"
+      ],
+      "nfc_payload": "02190530004900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0050-italian",
+      "name": "I tre porcellini e altre storie",
+      "description": "FABA figure 0050 (Italian). SKU: FFR14201",
+      "preview_image": "https://picsum.photos/seed/faba-0050/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0050/800"
+      ],
+      "nfc_payload": "02190530005000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0051-italian",
+      "name": "Filastrocche della rabbia",
+      "description": "FABA figure 0051 (Italian). SKU: FFR23907",
+      "preview_image": "https://picsum.photos/seed/faba-0051/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0051/800"
+      ],
+      "nfc_payload": "02190530005100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0052-italian",
+      "name": "Le storie del bosco: gnomi",
+      "description": "FABA figure 0052 (Italian). SKU: FFR13908",
+      "preview_image": "https://picsum.photos/seed/faba-0052/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0052/800"
+      ],
+      "nfc_payload": "02190530005200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0053-italian",
+      "name": "Il Gatto con gli Stivali e altre storie",
+      "description": "FABA figure 0053 (Italian). SKU: FFR14202",
+      "preview_image": "https://picsum.photos/seed/faba-0053/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0053/800"
+      ],
+      "nfc_payload": "02190530005300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0054-italian",
+      "name": "Viva la natura!",
+      "description": "FABA figure 0054 (Italian). SKU: FFR44102",
+      "preview_image": "https://picsum.photos/seed/faba-0054/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0054/800"
+      ],
+      "nfc_payload": "02190530005400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0055-italian",
+      "name": "Le coccole della buonanotte",
+      "description": "FABA figure 0055 (Italian). SKU: FFR34203",
+      "preview_image": "https://picsum.photos/seed/faba-0055/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0055/800"
+      ],
+      "nfc_payload": "02190530005500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0056-italian",
+      "name": "Cappuccetto Rosso e altre storie",
+      "description": "FABA figure 0056 (Italian). SKU: FFR14204",
+      "preview_image": "https://picsum.photos/seed/faba-0056/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0056/800"
+      ],
+      "nfc_payload": "02190530005600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0057-italian",
+      "name": "Le storie del bosco: fate",
+      "description": "FABA figure 0057 (Italian). SKU: FFR13909",
+      "preview_image": "https://picsum.photos/seed/faba-0057/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0057/800"
+      ],
+      "nfc_payload": "02190530005700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0058-italian",
+      "name": "Back to school for kids",
+      "description": "FABA figure 0058 (Italian). SKU: FFR44205",
+      "preview_image": "https://picsum.photos/seed/faba-0058/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0058/800"
+      ],
+      "nfc_payload": "02190530005800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0059-italian",
+      "name": "Happy English",
+      "description": "FABA figure 0059 (Italian). SKU: FFR40005",
+      "preview_image": "https://picsum.photos/seed/faba-0059/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0059/800"
+      ],
+      "nfc_payload": "02190530005900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0060-italian",
+      "name": "Le fiabe di Natale",
+      "description": "FABA figure 0060 (Italian). SKU: FFR14207",
+      "preview_image": "https://picsum.photos/seed/faba-0060/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0060/800"
+      ],
+      "nfc_payload": "02190530006000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0061-italian",
+      "name": "Canzoni di Natale",
+      "description": "FABA figure 0061 (Italian). SKU: FFR34103",
+      "preview_image": "https://picsum.photos/seed/faba-0061/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0061/800"
+      ],
+      "nfc_payload": "02190530006100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0062-italian",
+      "name": "I racconti di Masha",
+      "description": "FABA figure 0062 (Italian). SKU: FFR14301",
+      "preview_image": "https://picsum.photos/seed/faba-0062/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0062/800"
+      ],
+      "nfc_payload": "02190530006200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0063-italian",
+      "name": "Le storie di paura di Masha",
+      "description": "FABA figure 0063 (Italian). SKU: FFR14302",
+      "preview_image": "https://picsum.photos/seed/faba-0063/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0063/800"
+      ],
+      "nfc_payload": "02190530006300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0064-italian",
+      "name": "L'amore è come il formaggio",
+      "description": "FABA figure 0064 (Italian). SKU: FFR13603",
+      "preview_image": "https://picsum.photos/seed/faba-0064/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0064/800"
+      ],
+      "nfc_payload": "02190530006400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0065-italian",
+      "name": "Un assurdo weekend per Geronimo",
+      "description": "FABA figure 0065 (Italian). SKU: FFR13604",
+      "preview_image": "https://picsum.photos/seed/faba-0065/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0065/800"
+      ],
+      "nfc_payload": "02190530006500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0066-italian",
+      "name": "Il Gruffalò",
+      "description": "FABA figure 0066 (Italian). SKU: FFR14501",
+      "preview_image": "https://picsum.photos/seed/faba-0066/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0066/800"
+      ],
+      "nfc_payload": "02190530006600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0067-italian",
+      "name": "Gruffalò e la sua piccolina",
+      "description": "FABA figure 0067 (Italian). SKU: FFR14502",
+      "preview_image": "https://picsum.photos/seed/faba-0067/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0067/800"
+      ],
+      "nfc_payload": "02190530006700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0068-italian",
+      "name": "Bastoncino",
+      "description": "FABA figure 0068 (Italian). SKU: FFR14504",
+      "preview_image": "https://picsum.photos/seed/faba-0068/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0068/800"
+      ],
+      "nfc_payload": "02190530006800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0069-italian",
+      "name": "La strega Rossella",
+      "description": "FABA figure 0069 (Italian). SKU: FFR14503",
+      "preview_image": "https://picsum.photos/seed/faba-0069/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0069/800"
+      ],
+      "nfc_payload": "02190530006900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0070-italian",
+      "name": "Musica maestro!",
+      "description": "FABA figure 0070 (Italian). SKU: FFR34401",
+      "preview_image": "https://picsum.photos/seed/faba-0070/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0070/800"
+      ],
+      "nfc_payload": "02190530007000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0071-italian",
+      "name": "Filastrocche scaccia paura",
+      "description": "FABA figure 0071 (Italian). SKU: FFR23910",
+      "preview_image": "https://picsum.photos/seed/faba-0071/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0071/800"
+      ],
+      "nfc_payload": "02190530007100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0072-italian",
+      "name": "Il libro delle storie di Peppa",
+      "description": "FABA figure 0072 (Italian). SKU: FFR13913",
+      "preview_image": "https://picsum.photos/seed/faba-0072/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0072/800"
+      ],
+      "nfc_payload": "02190530007200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0073-italian",
+      "name": "Le avventure del Piccolo Principe",
+      "description": "FABA figure 0073 (Italian). SKU: FFR10001",
+      "preview_image": "https://picsum.photos/seed/faba-0073/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0073/800"
+      ],
+      "nfc_payload": "02190530007300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0074-italian",
+      "name": "La Sirenetta e un'altra storia",
+      "description": "FABA figure 0074 (Italian). SKU: FFR10002",
+      "preview_image": "https://picsum.photos/seed/faba-0074/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0074/800"
+      ],
+      "nfc_payload": "02190530007400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0075-italian",
+      "name": "Aladino e un'altra storia",
+      "description": "FABA figure 0075 (Italian). SKU: FFR10003",
+      "preview_image": "https://picsum.photos/seed/faba-0075/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0075/800"
+      ],
+      "nfc_payload": "02190530007500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0076-italian",
+      "name": "Cenerentola e un'altra storia",
+      "description": "FABA figure 0076 (Italian). SKU: FFR10004",
+      "preview_image": "https://picsum.photos/seed/faba-0076/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0076/800"
+      ],
+      "nfc_payload": "02190530007600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0077-italian",
+      "name": "Il Natale di Rudolph",
+      "description": "FABA figure 0077 (Italian). SKU: FFR10005",
+      "preview_image": "https://picsum.photos/seed/faba-0077/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0077/800"
+      ],
+      "nfc_payload": "02190530007700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0078-italian",
+      "name": "Le stagioni",
+      "description": "FABA figure 0078 (Italian). SKU: FFR40001",
+      "preview_image": "https://picsum.photos/seed/faba-0078/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0078/800"
+      ],
+      "nfc_payload": "02190530007800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0079-italian",
+      "name": "Baby party",
+      "description": "FABA figure 0079 (Italian). SKU: FFR30001",
+      "preview_image": "https://picsum.photos/seed/faba-0079/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0079/800"
+      ],
+      "nfc_payload": "02190530007900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0080-italian",
+      "name": "Dolci sinfonie di Mozart",
+      "description": "FABA figure 0080 (Italian). SKU: FFR30002",
+      "preview_image": "https://picsum.photos/seed/faba-0080/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0080/800"
+      ],
+      "nfc_payload": "02190530008000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0081-italian",
+      "name": "Biancaneve e un'altra storia",
+      "description": "FABA figure 0081 (Italian). SKU: FFR10008",
+      "preview_image": "https://picsum.photos/seed/faba-0081/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0081/800"
+      ],
+      "nfc_payload": "02190530008100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0082-italian",
+      "name": "Alice e un'altra storia",
+      "description": "FABA figure 0082 (Italian). SKU: FFR10009",
+      "preview_image": "https://picsum.photos/seed/faba-0082/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0082/800"
+      ],
+      "nfc_payload": "02190530008200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0083-italian",
+      "name": "I racconti di Giulio Coniglio",
+      "description": "FABA figure 0083 (Italian). SKU: FFR14901",
+      "preview_image": "https://picsum.photos/seed/faba-0083/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0083/800"
+      ],
+      "nfc_payload": "02190530008300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0084-italian",
+      "name": "Le storie della nuvola Olga",
+      "description": "FABA figure 0084 (Italian). SKU: FFR14801",
+      "preview_image": "https://picsum.photos/seed/faba-0084/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0084/800"
+      ],
+      "nfc_payload": "02190530008400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0085-italian",
+      "name": "Cantiamo insieme!",
+      "description": "FABA figure 0085 (Italian). SKU: FFR30005",
+      "preview_image": "https://picsum.photos/seed/faba-0085/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0085/800"
+      ],
+      "nfc_payload": "02190530008500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0086-italian",
+      "name": "1, 2, 3 tocca a te!",
+      "description": "FABA figure 0086 (Italian). SKU: FFR30006",
+      "preview_image": "https://picsum.photos/seed/faba-0086/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0086/800"
+      ],
+      "nfc_payload": "02190530008600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0087-italian",
+      "name": "Le storie del bosco: maghi",
+      "description": "FABA figure 0087 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0087/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0087/800"
+      ],
+      "nfc_payload": "02190530008700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0088-italian",
+      "name": "Baby yoga",
+      "description": "FABA figure 0088 (Italian). SKU: FFR40004",
+      "preview_image": "https://picsum.photos/seed/faba-0088/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0088/800"
+      ],
+      "nfc_payload": "02190530008800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0089-italian",
+      "name": "Bianca notte",
+      "description": "FABA figure 0089 (Italian). SKU: FFR30008",
+      "preview_image": "https://picsum.photos/seed/faba-0089/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0089/800"
+      ],
+      "nfc_payload": "02190530008900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0090-italian",
+      "name": "Snoopy storie da 5 minuti",
+      "description": "FABA figure 0090 (Italian). SKU: FFR14701",
+      "preview_image": "https://picsum.photos/seed/faba-0090/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0090/800"
+      ],
+      "nfc_payload": "02190530009000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0091-italian",
+      "name": "Un mare di canzoni",
+      "description": "FABA figure 0091 (Italian). SKU: FFR30004",
+      "preview_image": "https://picsum.photos/seed/faba-0091/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0091/800"
+      ],
+      "nfc_payload": "02190530009100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0092-italian",
+      "name": "Peter Pan e un'altra storia",
+      "description": "FABA figure 0092 (Italian). SKU: FFR10006",
+      "preview_image": "https://picsum.photos/seed/faba-0092/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0092/800"
+      ],
+      "nfc_payload": "02190530009200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0093-italian",
+      "name": "Divertiamoci con le tabelline!",
+      "description": "FABA figure 0093 (Italian). SKU: FFR30007",
+      "preview_image": "https://picsum.photos/seed/faba-0093/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0093/800"
+      ],
+      "nfc_payload": "02190530009300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0094-italian",
+      "name": "Buon compleanno!",
+      "description": "FABA figure 0094 (Italian). SKU: FFR30003",
+      "preview_image": "https://picsum.photos/seed/faba-0094/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0094/800"
+      ],
+      "nfc_payload": "02190530009400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0095-italian",
+      "name": "Il libro della giungla e un'altra storia",
+      "description": "FABA figure 0095 (Italian). SKU: FFR10007",
+      "preview_image": "https://picsum.photos/seed/faba-0095/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0095/800"
+      ],
+      "nfc_payload": "02190530009500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0096-italian",
+      "name": "Lo schiaccianoci",
+      "description": "FABA figure 0096 (Italian). SKU: FFR10010",
+      "preview_image": "https://picsum.photos/seed/faba-0096/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0096/800"
+      ],
+      "nfc_payload": "02190530009600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0097-italian",
+      "name": "Le storie di Ladybug e Chat Noir",
+      "description": "FABA figure 0097 (Italian). SKU: FFR15201",
+      "preview_image": "https://picsum.photos/seed/faba-0097/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0097/800"
+      ],
+      "nfc_payload": "02190530009700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0098-italian",
+      "name": "Oggi cucino io!",
+      "description": "FABA figure 0098 (Italian). SKU: CVI10001",
+      "preview_image": "https://picsum.photos/seed/faba-0098/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0098/800"
+      ],
+      "nfc_payload": "02190530009800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0099-italian",
+      "name": "Le avventure di Ladybug e Chat Noir: Dark Cupido",
+      "description": "FABA figure 0099 (Italian). SKU: BKI15201",
+      "preview_image": "https://picsum.photos/seed/faba-0099/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0099/800"
+      ],
+      "nfc_payload": "02190530009900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0100-italian",
+      "name": "PAW Patrol: I cuccioli salvano la festa dell'amicizia",
+      "description": "FABA figure 0100 (Italian). SKU: BKI15301",
+      "preview_image": "https://picsum.photos/seed/faba-0100/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0100/800"
+      ],
+      "nfc_payload": "02190530010000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0101-italian",
+      "name": "L'incredibile maestra Grace Trust",
+      "description": "FABA figure 0101 (Italian). SKU: BKI10001",
+      "preview_image": "https://picsum.photos/seed/faba-0101/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0101/800"
+      ],
+      "nfc_payload": "02190530010100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0102-italian",
+      "name": "Bruno l'orso insonne",
+      "description": "FABA figure 0102 (Italian). SKU: BKI10002",
+      "preview_image": "https://picsum.photos/seed/faba-0102/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0102/800"
+      ],
+      "nfc_payload": "02190530010200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0103-italian",
+      "name": "PAW Patrol la squadra dei cuccioli: Chase",
+      "description": "FABA figure 0103 (Italian). SKU: FFR15301",
+      "preview_image": "https://picsum.photos/seed/faba-0103/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0103/800"
+      ],
+      "nfc_payload": "02190530010300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0104-italian",
+      "name": "Storie della buonanotte",
+      "description": "FABA figure 0104 (Italian). SKU: FFR10014",
+      "preview_image": "https://picsum.photos/seed/faba-0104/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0104/800"
+      ],
+      "nfc_payload": "02190530010400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0105-italian",
+      "name": "Agata e la voce dell'acqua",
+      "description": "FABA figure 0105 (Italian). SKU: FBP10005",
+      "preview_image": "https://picsum.photos/seed/faba-0105/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0105/800"
+      ],
+      "nfc_payload": "02190530010500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0106-italian",
+      "name": "America Latina in musica",
+      "description": "FABA figure 0106 (Italian). SKU: FFR30012",
+      "preview_image": "https://picsum.photos/seed/faba-0106/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0106/800"
+      ],
+      "nfc_payload": "02190530010600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0107-italian",
+      "name": "Hot Wheels: dinosauri all'attacco",
+      "description": "FABA figure 0107 (Italian). SKU: FFR15602",
+      "preview_image": "https://picsum.photos/seed/faba-0107/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0107/800"
+      ],
+      "nfc_payload": "02190530010700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0108-italian",
+      "name": "Barbie: migliori amiche",
+      "description": "FABA figure 0108 (Italian). SKU: FFR15601",
+      "preview_image": "https://picsum.photos/seed/faba-0108/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0108/800"
+      ],
+      "nfc_payload": "02190530010800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0111-italian",
+      "name": "Il Mago di Oz",
+      "description": "FABA figure 0111 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0111/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0111/800"
+      ],
+      "nfc_payload": "02190530011100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0112-italian",
+      "name": "Olimpia e lo Spirito sportivo",
+      "description": "FABA figure 0112 (Italian). SKU: FFR10016",
+      "preview_image": "https://picsum.photos/seed/faba-0112/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0112/800"
+      ],
+      "nfc_payload": "02190530011200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0113-italian",
+      "name": "La festa degli animali",
+      "description": "FABA figure 0113 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0113/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0113/800"
+      ],
+      "nfc_payload": "02190530011300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0114-italian",
+      "name": "Codarossa diventa grande",
+      "description": "FABA figure 0114 (Italian). SKU: FFR10015",
+      "preview_image": "https://picsum.photos/seed/faba-0114/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0114/800"
+      ],
+      "nfc_payload": "02190530011400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0115-italian",
+      "name": "A ritmo di jazz",
+      "description": "FABA figure 0115 (Italian). SKU: FFR30013",
+      "preview_image": "https://picsum.photos/seed/faba-0115/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0115/800"
+      ],
+      "nfc_payload": "02190530011500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0116-italian",
+      "name": "PAW Patrol la squadra dei cuccioli: Skye",
+      "description": "FABA figure 0116 (Italian). SKU: FFR15302",
+      "preview_image": "https://picsum.photos/seed/faba-0116/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0116/800"
+      ],
+      "nfc_payload": "02190530011600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0117-italian",
+      "name": "PAW Patrol la squadra dei cuccioli: Marshall",
+      "description": "FABA figure 0117 (Italian). SKU: FFR15303",
+      "preview_image": "https://picsum.photos/seed/faba-0117/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0117/800"
+      ],
+      "nfc_payload": "02190530011700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0118-italian",
+      "name": "Sofia e la bicicletta magica",
+      "description": "FABA figure 0118 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0118/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0118/800"
+      ],
+      "nfc_payload": "02190530011800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0119-italian",
+      "name": "Sam il pompiere - Eroi in azione!",
+      "description": "FABA figure 0119 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0119/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0119/800"
+      ],
+      "nfc_payload": "02190530011900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0120-italian",
+      "name": "Il trenino Thomas - A tutto vapore!",
+      "description": "FABA figure 0120 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0120/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0120/800"
+      ],
+      "nfc_payload": "02190530012000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0121-italian",
+      "name": "Un giorno con Bing",
+      "description": "FABA figure 0121 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0121/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0121/800"
+      ],
+      "nfc_payload": "02190530012100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0122-italian",
+      "name": "A day with Olivia - Ascolta e impara",
+      "description": "FABA figure 0122 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0122/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0122/800"
+      ],
+      "nfc_payload": "02190530012200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0123-italian",
+      "name": "PAW Patrol - Alla ricerca della corona",
+      "description": "FABA figure 0123 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0123/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0123/800"
+      ],
+      "nfc_payload": "02190530012300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0124-italian",
+      "name": "PAW Patrol - Tracker si unisce alla PAW Patrol",
+      "description": "FABA figure 0124 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0124/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0124/800"
+      ],
+      "nfc_payload": "02190530012400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0125-italian",
+      "name": "Tutti a nanna con Oscar!",
+      "description": "FABA figure 0125 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0125/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0125/800"
+      ],
+      "nfc_payload": "02190530012500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0126-italian",
+      "name": "Piccole storie di Pimpa",
+      "description": "FABA figure 0126 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0126/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0126/800"
+      ],
+      "nfc_payload": "02190530012600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0127-italian",
+      "name": "Arriva Lucilla!",
+      "description": "FABA figure 0127 (Italian). SKU: FFR30016",
+      "preview_image": "https://picsum.photos/seed/faba-0127/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0127/800"
+      ],
+      "nfc_payload": "02190530012700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0128-italian",
+      "name": "Buonanotte Bing",
+      "description": "FABA figure 0128 (Italian). SKU: FFR15702",
+      "preview_image": "https://picsum.photos/seed/faba-0128/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0128/800"
+      ],
+      "nfc_payload": "02190530012800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0129-italian",
+      "name": "Facciamo il bagnetto",
+      "description": "FABA figure 0129 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0129/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0129/800"
+      ],
+      "nfc_payload": "02190530012900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0130-italian",
+      "name": "Laviamo i dentini",
+      "description": "FABA figure 0130 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0130/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0130/800"
+      ],
+      "nfc_payload": "02190530013000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0131-italian",
+      "name": "Felicity the fish",
+      "description": "FABA figure 0131 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0131/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0131/800"
+      ],
+      "nfc_payload": "02190530013100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0132-italian",
+      "name": "Le favole di Esopo",
+      "description": "FABA figure 0132 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0132/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0132/800"
+      ],
+      "nfc_payload": "02190530013200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0133-italian",
+      "name": "Le storie di Testaquadra",
+      "description": "FABA figure 0133 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0133/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0133/800"
+      ],
+      "nfc_payload": "02190530013300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0134-italian",
+      "name": "Ginnastica e movimento",
+      "description": "FABA figure 0134 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0134/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0134/800"
+      ],
+      "nfc_payload": "02190530013400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0135-italian",
+      "name": "A ritmo di musica",
+      "description": "FABA figure 0135 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0135/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0135/800"
+      ],
+      "nfc_payload": "02190530013500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0136-italian",
+      "name": "Nanna e rilassamento",
+      "description": "FABA figure 0136 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0136/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0136/800"
+      ],
+      "nfc_payload": "02190530013600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0137-italian",
+      "name": "Halloween",
+      "description": "FABA figure 0137 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0137/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0137/800"
+      ],
+      "nfc_payload": "02190530013700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0138-italian",
+      "name": "Natale",
+      "description": "FABA figure 0138 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0138/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0138/800"
+      ],
+      "nfc_payload": "02190530013800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0139-italian",
+      "name": "Fiabe dal mondo",
+      "description": "FABA figure 0139 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0139/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0139/800"
+      ],
+      "nfc_payload": "02190530013900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0140-italian",
+      "name": "Sabrina in viaggio nella storia - Le piramidi d'Egitto",
+      "description": "FABA figure 0140 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0140/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0140/800"
+      ],
+      "nfc_payload": "02190530014000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0142-italian",
+      "name": "Three adventures of Felicity the fish",
+      "description": "FABA figure 0142 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0142/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0142/800"
+      ],
+      "nfc_payload": "02190530014200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0143-italian",
+      "name": "Luna and Fizzle - Bedtime buddies",
+      "description": "FABA figure 0143 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0143/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0143/800"
+      ],
+      "nfc_payload": "02190530014300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0144-italian",
+      "name": "Zoo musicale",
+      "description": "FABA figure 0144 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0144/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0144/800"
+      ],
+      "nfc_payload": "02190530014400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0145-italian",
+      "name": "Un arcobaleno di musiche",
+      "description": "FABA figure 0145 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0145/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0145/800"
+      ],
+      "nfc_payload": "02190530014500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0146-italian",
+      "name": "English fun!",
+      "description": "FABA figure 0146 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0146/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0146/800"
+      ],
+      "nfc_payload": "02190530014600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0147-italian",
+      "name": "Capolavori di Beethoven",
+      "description": "FABA figure 0147 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0147/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0147/800"
+      ],
+      "nfc_payload": "02190530014700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0148-italian",
+      "name": "Dolci sogni",
+      "description": "FABA figure 0148 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0148/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0148/800"
+      ],
+      "nfc_payload": "02190530014800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0149-italian",
+      "name": "Dolcetto o scherzetto?",
+      "description": "FABA figure 0149 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0149/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0149/800"
+      ],
+      "nfc_payload": "02190530014900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0150-italian",
+      "name": "Le canzoni di Ele l'elefante",
+      "description": "FABA figure 0150 (Italian). SKU: FFR30015",
+      "preview_image": "https://picsum.photos/seed/faba-0150/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0150/800"
+      ],
+      "nfc_payload": "02190530015000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0151-italian",
+      "name": "Buon Natale!",
+      "description": "FABA figure 0151 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0151/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0151/800"
+      ],
+      "nfc_payload": "02190530015100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0152-italian",
+      "name": "Lounge Christmas",
+      "description": "FABA figure 0152 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0152/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0152/800"
+      ],
+      "nfc_payload": "02190530015200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0153-italian",
+      "name": "Unico come Leo",
+      "description": "FABA figure 0153 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0153/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0153/800"
+      ],
+      "nfc_payload": "02190530015300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0154-italian",
+      "name": "Sing with Daisy Dot",
+      "description": "FABA figure 0154 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0154/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0154/800"
+      ],
+      "nfc_payload": "02190530015400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0156-italian",
+      "name": "PAW Patrol la squadra dei cuccioli: Rocky",
+      "description": "FABA figure 0156 (Italian). SKU: FFR15305",
+      "preview_image": "https://picsum.photos/seed/faba-0156/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0156/800"
+      ],
+      "nfc_payload": "02190530015600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0157-italian",
+      "name": "Le canzoni di CoComelon",
+      "description": "FABA figure 0157 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0157/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0157/800"
+      ],
+      "nfc_payload": "02190530015700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0158-italian",
+      "name": "Che avventure, Topo Gigio!",
+      "description": "FABA figure 0158 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0158/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0158/800"
+      ],
+      "nfc_payload": "02190530015800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0159-italian",
+      "name": "Let’s rock’n’roll!",
+      "description": "FABA figure 0159 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0159/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0159/800"
+      ],
+      "nfc_payload": "02190530015900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0160-italian",
+      "name": "Frozen - Il regno di ghiaccio",
+      "description": "FABA figure 0160 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0160/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0160/800"
+      ],
+      "nfc_payload": "02190530016000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0161-italian",
+      "name": "Il re leone",
+      "description": "FABA figure 0161 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0161/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0161/800"
+      ],
+      "nfc_payload": "02190530016100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0162-italian",
+      "name": "Wish",
+      "description": "FABA figure 0162 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0162/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0162/800"
+      ],
+      "nfc_payload": "02190530016200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0163-italian",
+      "name": "La carica dei 101",
+      "description": "FABA figure 0163 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0163/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0163/800"
+      ],
+      "nfc_payload": "02190530016300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0164-italian",
+      "name": "Alla scoperta delle emozioni",
+      "description": "FABA figure 0164 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0164/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0164/800"
+      ],
+      "nfc_payload": "02190530016400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0165-italian",
+      "name": "Coccole e abbracci con Marta",
+      "description": "FABA figure 0165 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0165/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0165/800"
+      ],
+      "nfc_payload": "02190530016500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0166-italian",
+      "name": "Pop italiano per tutta la famiglia",
+      "description": "FABA figure 0166 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0166/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0166/800"
+      ],
+      "nfc_payload": "02190530016600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0167-italian",
+      "name": "Encanto Benvenuti a casita",
+      "description": "FABA figure 0167 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0167/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0167/800"
+      ],
+      "nfc_payload": "02190530016700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0168-italian",
+      "name": "Dumbo L'elefante volante",
+      "description": "FABA figure 0168 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0168/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0168/800"
+      ],
+      "nfc_payload": "02190530016800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0169-italian",
+      "name": "Otto, Spino e la tartaruga da salvare",
+      "description": "FABA figure 0169 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0169/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0169/800"
+      ],
+      "nfc_payload": "02190530016900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0170-italian",
+      "name": "Storie di pirati e corsari",
+      "description": "FABA figure 0170 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0170/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0170/800"
+      ],
+      "nfc_payload": "02190530017000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0171-italian",
+      "name": "Pippi Calzelunghe",
+      "description": "FABA figure 0171 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0171/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0171/800"
+      ],
+      "nfc_payload": "02190530017100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0172-italian",
+      "name": "I racconti di Elmer",
+      "description": "FABA figure 0172 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0172/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0172/800"
+      ],
+      "nfc_payload": "02190530017200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0173-italian",
+      "name": "Waiting for Christmas",
+      "description": "FABA figure 0173 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0173/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0173/800"
+      ],
+      "nfc_payload": "02190530017300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0174-italian",
+      "name": "Musica classica al violoncello",
+      "description": "FABA figure 0174 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0174/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0174/800"
+      ],
+      "nfc_payload": "02190530017400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0175-italian",
+      "name": "Canta con Carolina",
+      "description": "FABA figure 0175 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0175/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0175/800"
+      ],
+      "nfc_payload": "02190530017500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0176-italian",
+      "name": "Super Nonna e i Super Buffi",
+      "description": "FABA figure 0176 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0176/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0176/800"
+      ],
+      "nfc_payload": "02190530017600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0177-italian",
+      "name": "Sing along with Charlie",
+      "description": "FABA figure 0177 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0177/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0177/800"
+      ],
+      "nfc_payload": "02190530017700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0178-italian",
+      "name": "La Bella e la Bestia",
+      "description": "FABA figure 0178 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0178/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0178/800"
+      ],
+      "nfc_payload": "02190530017800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0179-italian",
+      "name": "Luca",
+      "description": "FABA figure 0179 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0179/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0179/800"
+      ],
+      "nfc_payload": "02190530017900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0180-italian",
+      "name": "Il Piccolo Principe",
+      "description": "FABA figure 0180 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0180/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0180/800"
+      ],
+      "nfc_payload": "02190530018000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0181-italian",
+      "name": "SpongeBob Avventure a Bikini Bottom",
+      "description": "FABA figure 0181 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0181/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0181/800"
+      ],
+      "nfc_payload": "02190530018100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0182-italian",
+      "name": "Il mondo di Dora",
+      "description": "FABA figure 0182 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0182/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0182/800"
+      ],
+      "nfc_payload": "02190530018200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0183-italian",
+      "name": "Dormi, dormi stellina",
+      "description": "FABA figure 0183 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0183/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0183/800"
+      ],
+      "nfc_payload": "02190530018300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0184-italian",
+      "name": "Milo e il grande torneo di calcio",
+      "description": "FABA figure 0184 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0184/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0184/800"
+      ],
+      "nfc_payload": "02190530018400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0185-italian",
+      "name": "Tutto balla con Lea",
+      "description": "FABA figure 0185 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0185/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0185/800"
+      ],
+      "nfc_payload": "02190530018500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0186-italian",
+      "name": "Canzoni per piccoli passi",
+      "description": "FABA figure 0186 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0186/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0186/800"
+      ],
+      "nfc_payload": "02190530018600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0187-italian",
+      "name": "Lilli e il Vagabondo",
+      "description": "FABA figure 0187 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0187/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0187/800"
+      ],
+      "nfc_payload": "02190530018700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0188-italian",
+      "name": "Mulan",
+      "description": "FABA figure 0188 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0188/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0188/800"
+      ],
+      "nfc_payload": "02190530018800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0189-italian",
+      "name": "Lilo e Stitch",
+      "description": "FABA figure 0189 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0189/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0189/800"
+      ],
+      "nfc_payload": "02190530018900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0190-neutral",
+      "name": "FABA·ME white",
+      "description": "FABA figure 0190 (Neutral). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0190/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0190/800"
+      ],
+      "nfc_payload": "02190530019000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0191-italian",
+      "name": "FABA•ME Banana",
+      "description": "FABA figure 0191 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0191/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0191/800"
+      ],
+      "nfc_payload": "02190530019100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0191-spanish",
+      "name": "FABA•ME Plátano",
+      "description": "FABA figure 0191 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0191/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0191/800"
+      ],
+      "nfc_payload": "02190530019100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0192-italian",
+      "name": "FABA•ME Pesca",
+      "description": "FABA figure 0192 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0192/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0192/800"
+      ],
+      "nfc_payload": "02190530019200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0192-spanish",
+      "name": "FABA•ME Melocotón",
+      "description": "FABA figure 0192 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0192/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0192/800"
+      ],
+      "nfc_payload": "02190530019200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0193-italian",
+      "name": "FABA•ME Menta",
+      "description": "FABA figure 0193 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0193/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0193/800"
+      ],
+      "nfc_payload": "02190530019300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0194-italian",
+      "name": "FABA•ME Fragola",
+      "description": "FABA figure 0194 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0194/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0194/800"
+      ],
+      "nfc_payload": "02190530019400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0195-italian",
+      "name": "FABA•ME Prato",
+      "description": "FABA figure 0195 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0195/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0195/800"
+      ],
+      "nfc_payload": "02190530019500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0196-italian",
+      "name": "FABA•ME Lavanda",
+      "description": "FABA figure 0196 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0196/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0196/800"
+      ],
+      "nfc_payload": "02190530019600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0198-neutral",
+      "name": "FABA·ME red",
+      "description": "FABA figure 0198 (Neutral). SKU: FFR50002",
+      "preview_image": "https://picsum.photos/seed/faba-0198/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0198/800"
+      ],
+      "nfc_payload": "02190530019800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0198-spanish",
+      "name": "FABA•ME Rojo",
+      "description": "FABA figure 0198 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0198/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0198/800"
+      ],
+      "nfc_payload": "02190530019800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0199-neutral",
+      "name": "FABA·ME Blue",
+      "description": "FABA figure 0199 (Neutral). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0199/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0199/800"
+      ],
+      "nfc_payload": "02190530019900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0200-french",
+      "name": "Les trois petits cochons",
+      "description": "FABA figure 0200 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0200/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0200/800"
+      ],
+      "nfc_payload": "02190530020000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0201-french",
+      "name": "Le Chat bottè et une autre histoire",
+      "description": "FABA figure 0201 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0201/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0201/800"
+      ],
+      "nfc_payload": "02190530020100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0202-french",
+      "name": "Le Petit Chaperon rouge",
+      "description": "FABA figure 0202 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0202/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0202/800"
+      ],
+      "nfc_payload": "02190530020200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0203-french",
+      "name": "Chants de Noël",
+      "description": "FABA figure 0203 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0203/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0203/800"
+      ],
+      "nfc_payload": "02190530020300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0204-french",
+      "name": "Let's sing together",
+      "description": "FABA figure 0204 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0204/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0204/800"
+      ],
+      "nfc_payload": "02190530020400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0205-french",
+      "name": "Chantez et apprenez avec nous",
+      "description": "FABA figure 0205 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0205/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0205/800"
+      ],
+      "nfc_payload": "02190530020500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0206-french",
+      "name": "Marcher dans le monde",
+      "description": "FABA figure 0206 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0206/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0206/800"
+      ],
+      "nfc_payload": "02190530020600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0207-french",
+      "name": "Le Gruffalo",
+      "description": "FABA figure 0207 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0207/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0207/800"
+      ],
+      "nfc_payload": "02190530020700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0208-french",
+      "name": "Petit Gruffalo",
+      "description": "FABA figure 0208 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0208/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0208/800"
+      ],
+      "nfc_payload": "02190530020800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0209-french",
+      "name": "La sorcière dans les airs",
+      "description": "FABA figure 0209 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0209/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0209/800"
+      ],
+      "nfc_payload": "02190530020900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0210-italian",
+      "name": "Il Piccolo Principe",
+      "description": "FABA figure 0210 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0210/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0210/800"
+      ],
+      "nfc_payload": "02190530021000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0211-french",
+      "name": "Les Chansons des Animaux",
+      "description": "FABA figure 0211 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0211/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0211/800"
+      ],
+      "nfc_payload": "02190530021100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0212-french",
+      "name": "Les câlins avant de dormir",
+      "description": "FABA figure 0212 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0212/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0212/800"
+      ],
+      "nfc_payload": "02190530021200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0213-french",
+      "name": "La petite Sirène",
+      "description": "FABA figure 0213 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0213/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0213/800"
+      ],
+      "nfc_payload": "02190530021300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0214-french",
+      "name": "Aladin et une autre histoire",
+      "description": "FABA figure 0214 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0214/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0214/800"
+      ],
+      "nfc_payload": "02190530021400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0215-french",
+      "name": "Cendrillon et une autre histoire",
+      "description": "FABA figure 0215 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0215/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0215/800"
+      ],
+      "nfc_payload": "02190530021500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0216-french",
+      "name": "Contes de Noël",
+      "description": "FABA figure 0216 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0216/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0216/800"
+      ],
+      "nfc_payload": "02190530021600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0217-french",
+      "name": "La licorne fantastique",
+      "description": "FABA figure 0217 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0217/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0217/800"
+      ],
+      "nfc_payload": "02190530021700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0218-french",
+      "name": "Douces symphonies de Mozart",
+      "description": "FABA figure 0218 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0218/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0218/800"
+      ],
+      "nfc_payload": "02190530021800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0219-french",
+      "name": "Le petit chanteur Nino",
+      "description": "FABA figure 0219 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0219/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0219/800"
+      ],
+      "nfc_payload": "02190530021900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0220-french",
+      "name": "Blanche Neige et une autre histoire",
+      "description": "FABA figure 0220 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0220/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0220/800"
+      ],
+      "nfc_payload": "02190530022000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0221-french",
+      "name": "Alice et une autre histoire",
+      "description": "FABA figure 0221 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0221/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0221/800"
+      ],
+      "nfc_payload": "02190530022100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0222-french",
+      "name": "Chansons pour danser",
+      "description": "FABA figure 0222 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0222/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0222/800"
+      ],
+      "nfc_payload": "02190530022200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0223-french",
+      "name": "Joue et chante",
+      "description": "FABA figure 0223 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0223/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0223/800"
+      ],
+      "nfc_payload": "02190530022300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0224-french",
+      "name": "Yoga pour les petits",
+      "description": "FABA figure 0224 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0224/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0224/800"
+      ],
+      "nfc_payload": "02190530022400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0225-french",
+      "name": "Blanche Nuit",
+      "description": "FABA figure 0225 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0225/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0225/800"
+      ],
+      "nfc_payload": "02190530022500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0226-french",
+      "name": "Snoopy histoires de 5 minutes",
+      "description": "FABA figure 0226 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0226/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0226/800"
+      ],
+      "nfc_payload": "02190530022600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0227-french",
+      "name": "Chansons au bord de l'eau",
+      "description": "FABA figure 0227 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0227/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0227/800"
+      ],
+      "nfc_payload": "02190530022700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0228-french",
+      "name": "Peter Pan et une autre histoire",
+      "description": "FABA figure 0228 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0228/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0228/800"
+      ],
+      "nfc_payload": "02190530022800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0229-french",
+      "name": "Joyeux Anniversaire !",
+      "description": "FABA figure 0229 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0229/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0229/800"
+      ],
+      "nfc_payload": "02190530022900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0230-french",
+      "name": "Le livre de la jungle et une autre histoire",
+      "description": "FABA figure 0230 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0230/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0230/800"
+      ],
+      "nfc_payload": "02190530023000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0232-french",
+      "name": "Monsieur Bout-de-Bois",
+      "description": "FABA figure 0232 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0232/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0232/800"
+      ],
+      "nfc_payload": "02190530023200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0233-french",
+      "name": "Musique classique au piano",
+      "description": "FABA figure 0233 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0233/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0233/800"
+      ],
+      "nfc_payload": "02190530023300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0234-french",
+      "name": "Les aventures de Pinocchio",
+      "description": "FABA figure 0234 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0234/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0234/800"
+      ],
+      "nfc_payload": "02190530023400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0235-french",
+      "name": "Musique africaine",
+      "description": "FABA figure 0235 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0235/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0235/800"
+      ],
+      "nfc_payload": "02190530023500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0236-french",
+      "name": "Pleine consience pour les petits",
+      "description": "FABA figure 0236 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0236/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0236/800"
+      ],
+      "nfc_payload": "02190530023600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0237-french",
+      "name": "Poulette Petit Pois",
+      "description": "FABA figure 0237 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0237/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0237/800"
+      ],
+      "nfc_payload": "02190530023700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0238-french",
+      "name": "C'est parti, happy English !",
+      "description": "FABA figure 0238 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0238/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0238/800"
+      ],
+      "nfc_payload": "02190530023800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0239-french",
+      "name": "Lily et Petit Dragon - Apprenons la politesse",
+      "description": "FABA figure 0239 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0239/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0239/800"
+      ],
+      "nfc_payload": "02190530023900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0240-french",
+      "name": "Maître Gorille et ses comptines",
+      "description": "FABA figure 0240 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0240/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0240/800"
+      ],
+      "nfc_payload": "02190530024000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0241-french",
+      "name": "Aujourd'hui c'est moi qui cuisine ! - Les histoires de tonton Albert",
+      "description": "FABA figure 0241 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0241/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0241/800"
+      ],
+      "nfc_payload": "02190530024100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0242-french",
+      "name": "L'extraordinaire maîtresse Grace Trust",
+      "description": "FABA figure 0242 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0242/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0242/800"
+      ],
+      "nfc_payload": "02190530024200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0243-french",
+      "name": "Jacques l'ours insomniaque",
+      "description": "FABA figure 0243 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0243/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0243/800"
+      ],
+      "nfc_payload": "02190530024300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0244-french",
+      "name": "Histoires du soir",
+      "description": "FABA figure 0244 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0244/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0244/800"
+      ],
+      "nfc_payload": "02190530024400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0245-french",
+      "name": "Agathe et la voix de l'eau",
+      "description": "FABA figure 0245 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0245/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0245/800"
+      ],
+      "nfc_payload": "02190530024500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0246-french",
+      "name": "Musique latino-américaine",
+      "description": "FABA figure 0246 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0246/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0246/800"
+      ],
+      "nfc_payload": "02190530024600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0247-french",
+      "name": "Hot Wheels – L’attaque des dinos",
+      "description": "FABA figure 0247 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0247/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0247/800"
+      ],
+      "nfc_payload": "02190530024700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0248-french",
+      "name": "Barbie – Les meilleures amies",
+      "description": "FABA figure 0248 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0248/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0248/800"
+      ],
+      "nfc_payload": "02190530024800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0249-french",
+      "name": "Les plus belles histoires de Martine",
+      "description": "FABA figure 0249 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0249/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0249/800"
+      ],
+      "nfc_payload": "02190530024900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0250-french",
+      "name": "Sophie et le vélo magique",
+      "description": "FABA figure 0250 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0250/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0250/800"
+      ],
+      "nfc_payload": "02190530025000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0253-french",
+      "name": "Le Magicien d'Oz",
+      "description": "FABA figure 0253 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0253/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0253/800"
+      ],
+      "nfc_payload": "02190530025300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0254-french",
+      "name": "Olympe et l'Esprit sportif",
+      "description": "FABA figure 0254 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0254/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0254/800"
+      ],
+      "nfc_payload": "02190530025400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0257-french",
+      "name": "Au rythme du jazz",
+      "description": "FABA figure 0257 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0257/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0257/800"
+      ],
+      "nfc_payload": "02190530025700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0258-french",
+      "name": "Sam le pompier - Les héros en action !",
+      "description": "FABA figure 0258 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0258/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0258/800"
+      ],
+      "nfc_payload": "02190530025800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0259-french",
+      "name": "Thomas et ses amis - Tous en avant !",
+      "description": "FABA figure 0259 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0259/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0259/800"
+      ],
+      "nfc_payload": "02190530025900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0260-french",
+      "name": "A day with Olivia - Écoutez et apprenez",
+      "description": "FABA figure 0260 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0260/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0260/800"
+      ],
+      "nfc_payload": "02190530026000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0261-french",
+      "name": "Au dodo, mon Oscar !",
+      "description": "FABA figure 0261 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0261/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0261/800"
+      ],
+      "nfc_payload": "02190530026100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0262-french",
+      "name": "La farandole des animaux",
+      "description": "FABA figure 0262 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0262/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0262/800"
+      ],
+      "nfc_payload": "02190530026200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0263-french",
+      "name": "Un jour en musique",
+      "description": "FABA figure 0263 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0263/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0263/800"
+      ],
+      "nfc_payload": "02190530026300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0264-french",
+      "name": "Prenons le bain",
+      "description": "FABA figure 0264 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0264/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0264/800"
+      ],
+      "nfc_payload": "02190530026400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0265-french",
+      "name": "Au rythme de la musique",
+      "description": "FABA figure 0265 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0265/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0265/800"
+      ],
+      "nfc_payload": "02190530026500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0266-french",
+      "name": "L'histoire de Felicity the fish",
+      "description": "FABA figure 0266 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0266/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0266/800"
+      ],
+      "nfc_payload": "02190530026600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0267-french",
+      "name": "Les histoires de Tête-carrée",
+      "description": "FABA figure 0267 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0267/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0267/800"
+      ],
+      "nfc_payload": "02190530026700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0268-french",
+      "name": "Gymnastique et activité physique",
+      "description": "FABA figure 0268 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0268/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0268/800"
+      ],
+      "nfc_payload": "02190530026800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0269-french",
+      "name": "Temps calme",
+      "description": "FABA figure 0269 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0269/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0269/800"
+      ],
+      "nfc_payload": "02190530026900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0270-french",
+      "name": "Brossons-nous les dents",
+      "description": "FABA figure 0270 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0270/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0270/800"
+      ],
+      "nfc_payload": "02190530027000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0271-french",
+      "name": "Célébrons Halloween",
+      "description": "FABA figure 0271 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0271/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0271/800"
+      ],
+      "nfc_payload": "02190530027100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0272-french",
+      "name": "Noël",
+      "description": "FABA figure 0272 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0272/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0272/800"
+      ],
+      "nfc_payload": "02190530027200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0273-french",
+      "name": "Unique comme Léo",
+      "description": "FABA figure 0273 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0273/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0273/800"
+      ],
+      "nfc_payload": "02190530027300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0274-french",
+      "name": "Chantez en anglais avec Daisy Dot",
+      "description": "FABA figure 0274 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0274/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0274/800"
+      ],
+      "nfc_payload": "02190530027400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0275-french",
+      "name": "Passion rock'n'roll",
+      "description": "FABA figure 0275 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0275/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0275/800"
+      ],
+      "nfc_payload": "02190530027500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0276-french",
+      "name": "À la découverte des émotions",
+      "description": "FABA figure 0276 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0276/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0276/800"
+      ],
+      "nfc_payload": "02190530027600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0277-french",
+      "name": "Câlins complices avec Marta",
+      "description": "FABA figure 0277 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0277/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0277/800"
+      ],
+      "nfc_payload": "02190530027700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0278-french",
+      "name": "Momo, Flip et le sauvetage de la tortue",
+      "description": "FABA figure 0278 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0278/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0278/800"
+      ],
+      "nfc_payload": "02190530027800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0279-french",
+      "name": "Grandir en chansons",
+      "description": "FABA figure 0279 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0279/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0279/800"
+      ],
+      "nfc_payload": "02190530027900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0280-french",
+      "name": "Milo et le grand tournoi de foot",
+      "description": "FABA figure 0280 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0280/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0280/800"
+      ],
+      "nfc_payload": "02190530028000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0281-french",
+      "name": "Tout danse avec Léa",
+      "description": "FABA figure 0281 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0281/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0281/800"
+      ],
+      "nfc_payload": "02190530028100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0282-french",
+      "name": "Dors bien, ma petite étoile",
+      "description": "FABA figure 0282 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0282/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0282/800"
+      ],
+      "nfc_payload": "02190530028200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0284-french",
+      "name": "Les chansons de Pocoyo",
+      "description": "FABA figure 0284 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0284/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0284/800"
+      ],
+      "nfc_payload": "02190530028400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0285-french",
+      "name": "Zébulon et Zébulon et les médecins volants",
+      "description": "FABA figure 0285 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0285/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0285/800"
+      ],
+      "nfc_payload": "02190530028500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0300-french",
+      "name": "Le festival des chansons [fr]",
+      "description": "FABA figure 0300 (French). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0300/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0300/800"
+      ],
+      "nfc_payload": "02190530030000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0400-spanish",
+      "name": "Ele el elefante",
+      "description": "FABA figure 0400 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0400/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0400/800"
+      ],
+      "nfc_payload": "02190530040000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0401-spanish",
+      "name": "Dulces sinfonías de Mozart",
+      "description": "FABA figure 0401 (Spanish). SKU: FFL30003",
+      "preview_image": "https://picsum.photos/seed/faba-0401/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0401/800"
+      ],
+      "nfc_payload": "02190530040100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0402-spanish",
+      "name": "Los abrazos de las buenas noches",
+      "description": "FABA figure 0402 (Spanish). SKU: FFL30002",
+      "preview_image": "https://picsum.photos/seed/faba-0402/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0402/800"
+      ],
+      "nfc_payload": "02190530040200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0403-spanish",
+      "name": "El unicornio feliz",
+      "description": "FABA figure 0403 (Spanish). SKU: FFL30001",
+      "preview_image": "https://picsum.photos/seed/faba-0403/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0403/800"
+      ],
+      "nfc_payload": "02190530040300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0404-spanish",
+      "name": "Canciones de Navidad",
+      "description": "FABA figure 0404 (Spanish). SKU: FFL30004",
+      "preview_image": "https://picsum.photos/seed/faba-0404/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0404/800"
+      ],
+      "nfc_payload": "02190530040400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0405-spanish",
+      "name": "El Gato con botas y otro cuento",
+      "description": "FABA figure 0405 (Spanish). SKU: FFE10003",
+      "preview_image": "https://picsum.photos/seed/faba-0405/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0405/800"
+      ],
+      "nfc_payload": "02190530040500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0406-spanish",
+      "name": "La Cenicienta y otro cuento",
+      "description": "FABA figure 0406 (Spanish). SKU: FFE10001",
+      "preview_image": "https://picsum.photos/seed/faba-0406/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0406/800"
+      ],
+      "nfc_payload": "02190530040600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0407-spanish",
+      "name": "Los tres Cerditos y otro cuento",
+      "description": "FABA figure 0407 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0407/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0407/800"
+      ],
+      "nfc_payload": "02190530040700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0408-spanish",
+      "name": "Caperucita Roja y otro cuento",
+      "description": "FABA figure 0408 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0408/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0408/800"
+      ],
+      "nfc_payload": "02190530040800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0409-spanish",
+      "name": "Dando saltos por el mundo",
+      "description": "FABA figure 0409 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0409/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0409/800"
+      ],
+      "nfc_payload": "02190530040900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0410-spanish",
+      "name": "El Grúfalo",
+      "description": "FABA figure 0410 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0410/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0410/800"
+      ],
+      "nfc_payload": "02190530041000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0411-spanish",
+      "name": "Las aventuras de Pinocho",
+      "description": "FABA figure 0411 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0411/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0411/800"
+      ],
+      "nfc_payload": "02190530041100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0412-spanish",
+      "name": "Canta y baila con Nino",
+      "description": "FABA figure 0412 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0412/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0412/800"
+      ],
+      "nfc_payload": "02190530041200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0413-spanish",
+      "name": "Aladino y la lámpara maravillosa",
+      "description": "FABA figure 0413 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0413/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0413/800"
+      ],
+      "nfc_payload": "02190530041300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0414-spanish",
+      "name": "Baby yoga",
+      "description": "FABA figure 0414 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0414/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0414/800"
+      ],
+      "nfc_payload": "02190530041400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0415-spanish",
+      "name": "Gallina Pintadita",
+      "description": "FABA figure 0415 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0415/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0415/800"
+      ],
+      "nfc_payload": "02190530041500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0416-spanish",
+      "name": "English! Canta y aprende",
+      "description": "FABA figure 0416 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0416/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0416/800"
+      ],
+      "nfc_payload": "02190530041600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0417-spanish",
+      "name": "Lily y Dragoncito – Enseñando buenos modales",
+      "description": "FABA figure 0417 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0417/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0417/800"
+      ],
+      "nfc_payload": "02190530041700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0418-spanish",
+      "name": "La Sirenita y otro cuento",
+      "description": "FABA figure 0418 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0418/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0418/800"
+      ],
+      "nfc_payload": "02190530041800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0419-catalan",
+      "name": "Canta i balla",
+      "description": "FABA figure 0419 (Catalan). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0419/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0419/800"
+      ],
+      "nfc_payload": "02190530041900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0420-catalan",
+      "name": "Sant Jordi i un altre conte",
+      "description": "FABA figure 0420 (Catalan). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0420/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0420/800"
+      ],
+      "nfc_payload": "02190530042000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0421-catalan",
+      "name": "Cançons populars per a infants",
+      "description": "FABA figure 0421 (Catalan). SKU: FFE30002",
+      "preview_image": "https://picsum.photos/seed/faba-0421/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0421/800"
+      ],
+      "nfc_payload": "02190530042100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0422-catalan",
+      "name": "En Patufet i altres contes",
+      "description": "FABA figure 0422 (Catalan). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0422/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0422/800"
+      ],
+      "nfc_payload": "02190530042200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0423-spanish",
+      "name": "Miraculous - Las Aventuras de Ladybug",
+      "description": "FABA figure 0423 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0423/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0423/800"
+      ],
+      "nfc_payload": "02190530042300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0425-spanish",
+      "name": "Miraculous - Las aventuras de Ladybug - Cupido Sombrio",
+      "description": "FABA figure 0425 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0425/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0425/800"
+      ],
+      "nfc_payload": "02190530042500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0426-spanish",
+      "name": "La increíble maestra Grace Trust",
+      "description": "FABA figure 0426 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0426/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0426/800"
+      ],
+      "nfc_payload": "02190530042600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0427-spanish",
+      "name": "Berto el oso despierto",
+      "description": "FABA figure 0427 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0427/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0427/800"
+      ],
+      "nfc_payload": "02190530042700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0428-spanish",
+      "name": "Cuentos con beso para las buenas noches",
+      "description": "FABA figure 0428 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0428/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0428/800"
+      ],
+      "nfc_payload": "02190530042800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0429-spanish",
+      "name": "Ágata y la voz del agua",
+      "description": "FABA figure 0429 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0429/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0429/800"
+      ],
+      "nfc_payload": "02190530042900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0430-spanish",
+      "name": "Latinoamérica en música",
+      "description": "FABA figure 0430 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0430/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0430/800"
+      ],
+      "nfc_payload": "02190530043000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0431-spanish",
+      "name": "Hot Wheels – Dinosaurios al ataque",
+      "description": "FABA figure 0431 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0431/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0431/800"
+      ],
+      "nfc_payload": "02190530043100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0432-spanish",
+      "name": "Barbie – Mejores amigas",
+      "description": "FABA figure 0432 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0432/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0432/800"
+      ],
+      "nfc_payload": "02190530043200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0435-spanish",
+      "name": "El Mago de Oz",
+      "description": "FABA figure 0435 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0435/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0435/800"
+      ],
+      "nfc_payload": "02190530043500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0436-spanish",
+      "name": "Música clásica de piano",
+      "description": "FABA figure 0436 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0436/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0436/800"
+      ],
+      "nfc_payload": "02190530043600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0438-spanish",
+      "name": "El rock de Romeo",
+      "description": "FABA figure 0438 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0438/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0438/800"
+      ],
+      "nfc_payload": "02190530043800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0439-spanish",
+      "name": "Colarroja se hace mayor",
+      "description": "FABA figure 0439 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0439/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0439/800"
+      ],
+      "nfc_payload": "02190530043900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0440-spanish",
+      "name": "Thomas y sus amigos - ¡A todo vapor!",
+      "description": "FABA figure 0440 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0440/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0440/800"
+      ],
+      "nfc_payload": "02190530044000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0441-spanish",
+      "name": "A day with Olivia - Escucha y aprende",
+      "description": "FABA figure 0441 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0441/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0441/800"
+      ],
+      "nfc_payload": "02190530044100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0442-spanish",
+      "name": "Cuenta atrás para Navidad",
+      "description": "FABA figure 0442 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0442/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0442/800"
+      ],
+      "nfc_payload": "02190530044200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0443-spanish",
+      "name": "¡Todos a dormir con Óscar!",
+      "description": "FABA figure 0443 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0443/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0443/800"
+      ],
+      "nfc_payload": "02190530044300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0444-spanish",
+      "name": "Canta y salta con Camila",
+      "description": "FABA figure 0444 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0444/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0444/800"
+      ],
+      "nfc_payload": "02190530044400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0445-spanish",
+      "name": "Creciendo cantando",
+      "description": "FABA figure 0445 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0445/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0445/800"
+      ],
+      "nfc_payload": "02190530044500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0446-spanish",
+      "name": "La hora del baño",
+      "description": "FABA figure 0446 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0446/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0446/800"
+      ],
+      "nfc_payload": "02190530044600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0447-spanish",
+      "name": "Al ritmo de la música",
+      "description": "FABA figure 0447 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0447/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0447/800"
+      ],
+      "nfc_payload": "02190530044700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0448-spanish",
+      "name": "La historia de Felicity the fish",
+      "description": "FABA figure 0448 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0448/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0448/800"
+      ],
+      "nfc_payload": "02190530044800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0449-spanish",
+      "name": "Las historias de Caracuadrada",
+      "description": "FABA figure 0449 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0449/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0449/800"
+      ],
+      "nfc_payload": "02190530044900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0450-spanish",
+      "name": "Gimnasia y movimiento",
+      "description": "FABA figure 0450 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0450/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0450/800"
+      ],
+      "nfc_payload": "02190530045000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0451-spanish",
+      "name": "Sueño y relajación",
+      "description": "FABA figure 0451 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0451/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0451/800"
+      ],
+      "nfc_payload": "02190530045100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0452-spanish",
+      "name": "Nos lavamos los dientes",
+      "description": "FABA figure 0452 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0452/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0452/800"
+      ],
+      "nfc_payload": "02190530045200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0453-spanish",
+      "name": "Celebramos Halloween",
+      "description": "FABA figure 0453 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0453/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0453/800"
+      ],
+      "nfc_payload": "02190530045300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0454-spanish",
+      "name": "Navidad",
+      "description": "FABA figure 0454 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0454/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0454/800"
+      ],
+      "nfc_payload": "02190530045400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0455-spanish",
+      "name": "Único como Leo",
+      "description": "FABA figure 0455 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0455/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0455/800"
+      ],
+      "nfc_payload": "02190530045500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0456-spanish",
+      "name": "Canta en inglés con Daisy Dot",
+      "description": "FABA figure 0456 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0456/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0456/800"
+      ],
+      "nfc_payload": "02190530045600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0457-spanish",
+      "name": "Las canciones de CoComelon",
+      "description": "FABA figure 0457 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0457/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0457/800"
+      ],
+      "nfc_payload": "02190530045700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0459-spanish",
+      "name": "¡A todo rock'n'roll!",
+      "description": "FABA figure 0459 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0459/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0459/800"
+      ],
+      "nfc_payload": "02190530045900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0460-spanish",
+      "name": "Frozen El reino del hielo",
+      "description": "FABA figure 0460 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0460/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0460/800"
+      ],
+      "nfc_payload": "02190530046000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0461-spanish",
+      "name": "El rey leon",
+      "description": "FABA figure 0461 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0461/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0461/800"
+      ],
+      "nfc_payload": "02190530046100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0462-spanish",
+      "name": "Wish El poder de los deseos",
+      "description": "FABA figure 0462 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0462/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0462/800"
+      ],
+      "nfc_payload": "02190530046200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0463-spanish",
+      "name": "101 Dálmatas",
+      "description": "FABA figure 0463 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0463/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0463/800"
+      ],
+      "nfc_payload": "02190530046300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0464-spanish",
+      "name": "Descubriendo las emociones",
+      "description": "FABA figure 0464 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0464/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0464/800"
+      ],
+      "nfc_payload": "02190530046400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0466-catalan",
+      "name": "Un any en cançons",
+      "description": "FABA figure 0466 (Catalan). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0466/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0466/800"
+      ],
+      "nfc_payload": "02190530046600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0467-spanish",
+      "name": "Mimos y abrazos con Marta",
+      "description": "FABA figure 0467 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0467/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0467/800"
+      ],
+      "nfc_payload": "02190530046700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0468-spanish",
+      "name": "Encanto ¡Bienvenidos a casita!",
+      "description": "FABA figure 0468 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0468/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0468/800"
+      ],
+      "nfc_payload": "02190530046800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0469-spanish",
+      "name": "Dumbo",
+      "description": "FABA figure 0469 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0469/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0469/800"
+      ],
+      "nfc_payload": "02190530046900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0470-spanish",
+      "name": "Otto, Espino y el salvamento de la tortuga",
+      "description": "FABA figure 0470 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0470/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0470/800"
+      ],
+      "nfc_payload": "02190530047000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0471-spanish",
+      "name": "Historias de piratas y corsarios",
+      "description": "FABA figure 0471 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0471/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0471/800"
+      ],
+      "nfc_payload": "02190530047100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0472-catalan",
+      "name": "L’aranyeta cantadora",
+      "description": "FABA figure 0472 (Catalan). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0472/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0472/800"
+      ],
+      "nfc_payload": "02190530047200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0473-spanish",
+      "name": "La Bella y la Bestia",
+      "description": "FABA figure 0473 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0473/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0473/800"
+      ],
+      "nfc_payload": "02190530047300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0474-spanish",
+      "name": "Luca",
+      "description": "FABA figure 0474 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0474/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0474/800"
+      ],
+      "nfc_payload": "02190530047400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0475-spanish",
+      "name": "El Principito",
+      "description": "FABA figure 0475 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0475/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0475/800"
+      ],
+      "nfc_payload": "02190530047500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0476-spanish",
+      "name": "La Patrulla Canina Chase",
+      "description": "FABA figure 0476 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0476/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0476/800"
+      ],
+      "nfc_payload": "02190530047600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0478-spanish",
+      "name": "La Patrulla Canina Skye",
+      "description": "FABA figure 0478 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0478/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0478/800"
+      ],
+      "nfc_payload": "02190530047800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0482-spanish",
+      "name": "El mundo de Dora",
+      "description": "FABA figure 0482 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0482/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0482/800"
+      ],
+      "nfc_payload": "02190530048200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0483-spanish",
+      "name": "Milo y el gran torneo de fútbol",
+      "description": "FABA figure 0483 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0483/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0483/800"
+      ],
+      "nfc_payload": "02190530048300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0484-spanish",
+      "name": "Todo baila con Lea",
+      "description": "FABA figure 0484 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0484/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0484/800"
+      ],
+      "nfc_payload": "02190530048400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0486-spanish",
+      "name": "La Dama y el Vagabundo",
+      "description": "FABA figure 0486 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0486/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0486/800"
+      ],
+      "nfc_payload": "02190530048600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0487-spanish",
+      "name": "Mulan",
+      "description": "FABA figure 0487 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0487/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0487/800"
+      ],
+      "nfc_payload": "02190530048700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0488-spanish",
+      "name": "Lilo y Stitch",
+      "description": "FABA figure 0488 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0488/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0488/800"
+      ],
+      "nfc_payload": "02190530048800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0489-spanish",
+      "name": "Vaiana",
+      "description": "FABA figure 0489 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0489/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0489/800"
+      ],
+      "nfc_payload": "02190530048900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0490-spanish",
+      "name": "Duerme, duerme estrellita",
+      "description": "FABA figure 0490 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0490/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0490/800"
+      ],
+      "nfc_payload": "02190530049000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0491-spanish",
+      "name": "Las canciones de Pocoyó",
+      "description": "FABA figure 0491 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0491/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0491/800"
+      ],
+      "nfc_payload": "02190530049100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0493-spanish",
+      "name": "Rexi y los misterios de la naturaleza",
+      "description": "FABA figure 0493 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0493/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0493/800"
+      ],
+      "nfc_payload": "02190530049300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0494-catalan",
+      "name": "Els tres porquets i un altre conte",
+      "description": "FABA figure 0494 (Catalan). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0494/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0494/800"
+      ],
+      "nfc_payload": "02190530049400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0495-spanish",
+      "name": "Cars",
+      "description": "FABA figure 0495 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0495/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0495/800"
+      ],
+      "nfc_payload": "02190530049500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0496-spanish",
+      "name": "Toy Story",
+      "description": "FABA figure 0496 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0496/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0496/800"
+      ],
+      "nfc_payload": "02190530049600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0497-spanish",
+      "name": "Historias de valerosos caballeros",
+      "description": "FABA figure 0497 (Spanish). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0497/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0497/800"
+      ],
+      "nfc_payload": "02190530049700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0600-latam",
+      "name": "El gato con botas y otro cuento",
+      "description": "FABA figure 0600 (Latam). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0600/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0600/800"
+      ],
+      "nfc_payload": "02190530060000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0601-latam",
+      "name": "La cenicienta y otro cuento",
+      "description": "FABA figure 0601 (Latam). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0601/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0601/800"
+      ],
+      "nfc_payload": "02190530060100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0602-latam",
+      "name": "Los tres cerditos y otro cuento",
+      "description": "FABA figure 0602 (Latam). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0602/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0602/800"
+      ],
+      "nfc_payload": "02190530060200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0701-italian",
+      "name": "44 Gatti Buffycats in concerto",
+      "description": "FABA figure 0701 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0701/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0701/800"
+      ],
+      "nfc_payload": "02190530070100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0702-italian",
+      "name": "Kokò e l'abbraccio della buonanotte",
+      "description": "FABA figure 0702 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0702/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0702/800"
+      ],
+      "nfc_payload": "02190530070200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0704-italian",
+      "name": "Le canzoni di Pocoyo",
+      "description": "FABA figure 0704 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0704/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0704/800"
+      ],
+      "nfc_payload": "02190530070400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0705-italian",
+      "name": "Zog e Zog e i medici volanti",
+      "description": "FABA figure 0705 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0705/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0705/800"
+      ],
+      "nfc_payload": "02190530070500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0706-italian",
+      "name": "Le sigle dei cartoni con Uan",
+      "description": "FABA figure 0706 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0706/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0706/800"
+      ],
+      "nfc_payload": "02190530070600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0707-italian",
+      "name": "Paura e coraggio con Artù",
+      "description": "FABA figure 0707 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0707/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0707/800"
+      ],
+      "nfc_payload": "02190530070700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0708-italian",
+      "name": "Rexi e i misteri della natura",
+      "description": "FABA figure 0708 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0708/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0708/800"
+      ],
+      "nfc_payload": "02190530070800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0709-italian",
+      "name": "Oceania",
+      "description": "FABA figure 0709 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0709/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0709/800"
+      ],
+      "nfc_payload": "02190530070900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0710-italian",
+      "name": "Cars",
+      "description": "FABA figure 0710 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0710/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0710/800"
+      ],
+      "nfc_payload": "02190530071000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0711-italian",
+      "name": "Toy Story",
+      "description": "FABA figure 0711 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0711/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0711/800"
+      ],
+      "nfc_payload": "02190530071100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0718-italian",
+      "name": "Tommy topo canterino",
+      "description": "FABA figure 0718 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0718/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0718/800"
+      ],
+      "nfc_payload": "02190530071800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-0719-italian",
+      "name": "Canta con Zoey!",
+      "description": "FABA figure 0719 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-0719/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-0719/800"
+      ],
+      "nfc_payload": "02190530071900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1016-dutch",
+      "name": "Faba•Me Rood",
+      "description": "FABA figure 1016 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1016/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1016/800"
+      ],
+      "nfc_payload": "02190530101600",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1017-dutch",
+      "name": "Klassieke pianomuziek",
+      "description": "FABA figure 1017 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1017/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1017/800"
+      ],
+      "nfc_payload": "02190530101700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1018-dutch",
+      "name": "Rustige symfonieën van Mozart",
+      "description": "FABA figure 1018 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1018/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1018/800"
+      ],
+      "nfc_payload": "02190530101800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1019-dutch",
+      "name": "Zachte slaapliedjes",
+      "description": "FABA figure 1019 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1019/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1019/800"
+      ],
+      "nfc_payload": "02190530101900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1020-dutch",
+      "name": "Zing mee met Pepper",
+      "description": "FABA figure 1020 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1020/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1020/800"
+      ],
+      "nfc_payload": "02190530102000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1021-dutch",
+      "name": "Dierenliedjes",
+      "description": "FABA figure 1021 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1021/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1021/800"
+      ],
+      "nfc_payload": "02190530102100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1022-dutch",
+      "name": "Zing mee in het Engels met Daisy Dot",
+      "description": "FABA figure 1022 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1022/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1022/800"
+      ],
+      "nfc_payload": "02190530102200",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1023-dutch",
+      "name": "Engelse kerstliedjes",
+      "description": "FABA figure 1023 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1023/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1023/800"
+      ],
+      "nfc_payload": "02190530102300",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1024-dutch",
+      "name": "Doe mee met de rock’n’roll!",
+      "description": "FABA figure 1024 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1024/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1024/800"
+      ],
+      "nfc_payload": "02190530102400",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1025-dutch",
+      "name": "Charlie's Engelse Liedjes",
+      "description": "FABA figure 1025 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1025/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1025/800"
+      ],
+      "nfc_payload": "02190530102500",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1027-dutch",
+      "name": "PAW Patrol: Chase",
+      "description": "FABA figure 1027 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1027/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1027/800"
+      ],
+      "nfc_payload": "02190530102700",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1028-dutch",
+      "name": "PAW Patrol Skye",
+      "description": "FABA figure 1028 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1028/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1028/800"
+      ],
+      "nfc_payload": "02190530102800",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1029-dutch",
+      "name": "De drie kleine biggetjes en nog een verhaal",
+      "description": "FABA figure 1029 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1029/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1029/800"
+      ],
+      "nfc_payload": "02190530102900",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1030-dutch",
+      "name": "Roodkapje en nog een verhaal",
+      "description": "FABA figure 1030 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1030/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1030/800"
+      ],
+      "nfc_payload": "02190530103000",
+      "models_3d": []
+    },
+    {
+      "id": "faba-1031-dutch",
+      "name": "Zing met Zoey!",
+      "description": "FABA figure 1031 (Dutch). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-1031/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-1031/800"
+      ],
+      "nfc_payload": "02190530103100",
+      "models_3d": []
+    },
+    {
+      "id": "faba-9999-italian",
+      "name": "Bedtime routine",
+      "description": "FABA figure 9999 (Italian). SKU: n/a",
+      "preview_image": "https://picsum.photos/seed/faba-9999/400",
+      "gallery_images": [
+        "https://picsum.photos/seed/faba-9999/800"
+      ],
+      "nfc_payload": "02190530999900",
+      "models_3d": []
+    }
+  ]
+}

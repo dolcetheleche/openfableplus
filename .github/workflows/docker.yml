@@ -18,8 +18,9 @@ jobs:
 
       - name: Check that the app responds
         run: |
-          curl -fsS http://localhost:3000/ | grep -q fabalicious
+          curl -fsS http://localhost:3000/ | grep -q static/registry.json
           curl -fsS "http://localhost:3000/nfc-write?payl=02190530500100" > /dev/null
+          curl -fsS http://localhost:3000/registry.json | jq -e '.characters | length > 0'
           curl -fsS http://localhost:3000/manifest.webmanifest | grep -q OpenFable
 
       - name: Logs

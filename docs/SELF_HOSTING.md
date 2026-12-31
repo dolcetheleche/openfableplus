@@ -28,7 +28,7 @@ Put these in a `.env` file next to `docker-compose.yml`:
 | Variable | Default | Meaning |
 |---|---|---|
 | `OPENFABLE_PORT` | `3000` | Port on the host |
-| `PUBLIC_DEFAULT_REGISTRY_URL` | the fabalicious `registry.json` | Registry loaded the first time a browser opens the app. Browsers that already have a registry keep theirs; add others under **Settings**. |
+| `PUBLIC_DEFAULT_REGISTRY_URL` | [static/registry.json](../static/registry.json) in this repo | Registry loaded the first time a browser opens the app. Browsers that already have a registry keep theirs; add others under **Settings**. |
 
 A registry on another domain must send `Access-Control-Allow-Origin`.
 `raw.githubusercontent.com` does.

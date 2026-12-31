@@ -9,4 +9,4 @@ services:
       - "${OPENFABLE_PORT:-3000}:3000"
     environment:
       # Loaded once, the first time a browser opens the app with no registries.
-      PUBLIC_DEFAULT_REGISTRY_URL: ${PUBLIC_DEFAULT_REGISTRY_URL:-https://raw.githubusercontent.com/dolcetheleche/fabalicious/refs/heads/main/registry.json}
+      PUBLIC_DEFAULT_REGISTRY_URL: ${PUBLIC_DEFAULT_REGISTRY_URL:-https://raw.githubusercontent.com/dolcetheleche/openfableplus/main/static/registry.json}

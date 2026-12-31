@@ -4,9 +4,9 @@ The **NFC Tag Data** column contains the NDEF text record to write onto the tag:
 `02190530` + the 4-digit figure ID + `00`. See [FAQ.md](https://github.com/wansors/myfaba-hacks/blob/main/FAQ.md) and [FAQ_TAGS.md](https://github.com/wansors/myfaba-hacks/blob/main/FAQ_TAGS.md)
 for details on compatible chips and writing tools.
 
-Source: [wansors/myfaba-hacks](https://github.com/wansors/myfaba-hacks/blob/main/TAGS.md) (GPL-3.0), copied from
-[dolcetheleche/fabalicious](https://github.com/dolcetheleche/fabalicious/blob/main/scripts/TAGS.md).
-The app itself reads `registry.json`, not this file.
+Source: [wansors/myfaba-hacks](https://github.com/wansors/myfaba-hacks/blob/main/TAGS.md) (GPL-3.0).
+The app itself reads [registry.json](../static/registry.json), not this file. `scripts/merge_registry.py`
+builds the registry from this table and a FabaForge `figures.csv`.
 
 |  ID  | Language        | Figure Name                                                          | SKU      | NFC Tag Data   |
 | ---- | --------------- | -------------------------------------------------------------------- | -------- |----------------|
