@@ -97,7 +97,7 @@ def main():
     registry = {
         "meta": {
             "name": "FABA Figures (merged)",
-            "version": "1.1.1",
+            "version": "1.2.0",
             "maintainer": "dolcetheleche",
         },
         "characters": characters,
