@@ -30,6 +30,9 @@
     const nfc = useNFC();
     let showFableForgeModal = $state(false);
 
+    // Picture chosen from the thumbnails. Belongs to one character, so the next one starts with its cover.
+    let selected = $state<{ id: string; image: string } | null>(null);
+
     async function handleShare(char: any) {
         const url = new URL(window.location.origin + '/character');
         url.searchParams.set('id', char.id);
@@ -128,6 +131,7 @@
 			<Button href="/">Back to Gallery</Button>
 		</div>
 	{:else}
+		{@const mainImage = selected?.id === char.id ? selected.image : char.gallery_images[0] || char.preview_image}
 		<div class="space-y-8">
             <div class="grid gap-6 md:grid-cols-2">
                 <div class="space-y-4">
@@ -135,9 +139,9 @@
                         class="overflow-hidden bg-muted" 
                         style="view-transition-name: char-card-{id}"
                     >
-                        {#if char.gallery_images[0] || char.preview_image}
+                        {#if mainImage}
                             <Image 
-                                src={char.gallery_images[0] || char.preview_image} 
+                                src={mainImage} 
                                 alt={char.name}
                                 layout="fullWidth"
                                 class="aspect-square object-cover"
@@ -151,10 +155,19 @@
                     
                     {#if char.gallery_images && char.gallery_images.length > 1}
                         <div class="grid grid-cols-4 gap-3">
-                            {#each char.gallery_images as img}
-                                <div class="aspect-square bg-muted rounded-xl overflow-hidden border border-border shadow-xs hover:scale-105 transition-transform">
-                                    <Image src={img} alt="" layout="fullWidth" class="object-cover h-full" />
-                                </div>
+                            {#each char.gallery_images as img, i}
+                                <button
+                                    type="button"
+                                    onclick={() => (selected = { id: char.id, image: img })}
+                                    aria-label="Show picture {i + 1}"
+                                    aria-pressed={img === mainImage}
+                                    class={cn(
+                                        'aspect-square bg-muted rounded-xl overflow-hidden border shadow-xs cursor-pointer hover:scale-105 transition-transform',
+                                        img === mainImage ? 'border-brand-indigo ring-2 ring-brand-indigo' : 'border-border'
+                                    )}
+                                >
+                                    <Image src={img} alt="" layout="fullWidth" class="object-cover size-full" />
+                                </button>
                             {/each}
                         </div>
                     {/if}
