@@ -9,6 +9,7 @@
 	import { registryService } from '$lib/services/registry';
 	import { db } from '$lib/db';
     import { DEFAULT_REGISTRY_URL } from '$lib/constants';
+    import { env } from '$env/dynamic/public';
     import { onNavigate } from '$app/navigation';
 
 	let { children } = $props();
@@ -33,7 +34,7 @@
 		
 		if (registries.length === 0) {
             console.log('Initializing default registry...');
-            await registryService.fetchRegistry(DEFAULT_REGISTRY_URL);
+            await registryService.fetchRegistry(env.PUBLIC_DEFAULT_REGISTRY_URL || DEFAULT_REGISTRY_URL);
             queryClient.invalidateQueries({ queryKey: ['registries'] });
             queryClient.invalidateQueries({ queryKey: ['characters'] });
         } else if (needsUpdate) {
