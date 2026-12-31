@@ -9,6 +9,10 @@ import csv
 import json
 import re
 import sys
+from pathlib import Path
+
+# Pictures by character id, cover first. Links to the product photos on myfaba.it.
+COVERS = json.loads(Path(__file__).with_name("covers.json").read_text(encoding="utf-8"))
 
 ROW = re.compile(
     r"^\|\s*(\d{4})\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*([^|]*?)\s*\|\s*(\d{14})\s*\|"
@@ -72,12 +76,14 @@ def main():
     for (fid, lang), e in sorted(merged.items(), key=lambda kv: (int(kv[0][0]), kv[0][1])):
         if wanted and fid not in wanted:
             continue
+        char_id = f"faba-{fid}-{slug(lang)}"
+        images = COVERS.get(char_id, [])
         characters.append({
-            "id": f"faba-{fid}-{slug(lang)}",
+            "id": char_id,
             "name": e["name"],
             "description": f"FABA figure {fid} ({lang}). SKU: {e['sku'] or 'n/a'}",
-            "preview_image": f"https://picsum.photos/seed/faba-{fid}/400",
-            "gallery_images": [f"https://picsum.photos/seed/faba-{fid}/800"],
+            **({"preview_image": images[0]} if images else {}),
+            "gallery_images": images,
             "nfc_payload": e["payload"],
             "models_3d": [],
         })
@@ -88,7 +94,7 @@ def main():
     registry = {
         "meta": {
             "name": "FABA Figures (merged)",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "maintainer": "dolcetheleche",
         },
         "characters": characters,

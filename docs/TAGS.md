@@ -8,6 +8,10 @@ Source: [wansors/myfaba-hacks](https://github.com/wansors/myfaba-hacks/blob/main
 The app itself reads [registry.json](../static/registry.json), not this file. `scripts/merge_registry.py`
 builds the registry from this table and a FabaForge `figures.csv`.
 
+Pictures come from `scripts/covers.json`: links to the product photos on [myfaba.it](https://www.myfaba.it),
+matched by SKU or name. The photos belong to FABA and are not stored in this repo. Figures
+that the shop no longer lists have no picture.
+
 |  ID  | Language        | Figure Name                                                          | SKU      | NFC Tag Data   |
 | ---- | --------------- | -------------------------------------------------------------------- | -------- |----------------|
 | 0010 | Italian         | Il mondo secondo Tea!                                                | FFR13903 | 02190530001000 |

@@ -5,7 +5,7 @@
 	import { Button } from '$lib/components/ui/button';
 	import * as Card from '$lib/components/ui/card';
 	import { Image } from '@unpic/svelte';
-	import { Search } from 'lucide-svelte';
+	import { ImageOff, Search } from 'lucide-svelte';
     import { createVirtualizer } from '@tanstack/svelte-virtual';
     import { onMount, unmount } from 'svelte';
 
@@ -116,12 +116,18 @@
                     >
 						<Card.Root class="h-full border-none p-0 bg-surface shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1 rounded-[20px] overflow-hidden">
 							<div class="aspect-square relative overflow-hidden">
-								<Image
-									src={character.preview_image || character.gallery_images[0]}
-									alt={character.name}
-									layout="fullWidth"
-									class="object-cover size-full transition-transform duration-700 group-hover:scale-110"
-								/>
+								{#if character.preview_image || character.gallery_images[0]}
+									<Image
+										src={character.preview_image || character.gallery_images[0]}
+										alt={character.name}
+										layout="fullWidth"
+										class="object-cover size-full transition-transform duration-700 group-hover:scale-110"
+									/>
+								{:else}
+									<div class="size-full bg-muted flex items-center justify-center">
+										<ImageOff class="size-10 text-muted-foreground/50" aria-label="No picture" />
+									</div>
+								{/if}
                                 <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
 							</div>
 							<Card.Content class="p-4 relative">

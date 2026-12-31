@@ -5,7 +5,7 @@
 	import { registryService } from '$lib/services/registry';
 	import { Button } from '$lib/components/ui/button';
 	import { Image } from '@unpic/svelte';
-	import { ArrowLeft, Nfc, ExternalLink, Share2, Check, Download } from 'lucide-svelte';
+	import { ArrowLeft, ImageOff, Nfc, ExternalLink, Share2, Check, Download } from 'lucide-svelte';
 	import { useNFC } from '$lib/hooks/useNFC.svelte';
     import * as Card from '$lib/components/ui/card';
 	import { toast } from 'svelte-sonner';
@@ -135,12 +135,18 @@
                         class="overflow-hidden bg-muted" 
                         style="view-transition-name: char-card-{id}"
                     >
-                        <Image 
-                            src={char.gallery_images[0] || char.preview_image} 
-                            alt={char.name}
-                            layout="fullWidth"
-                            class="aspect-square object-cover"
-                        />
+                        {#if char.gallery_images[0] || char.preview_image}
+                            <Image 
+                                src={char.gallery_images[0] || char.preview_image} 
+                                alt={char.name}
+                                layout="fullWidth"
+                                class="aspect-square object-cover"
+                            />
+                        {:else}
+                            <div class="aspect-square flex items-center justify-center">
+                                <ImageOff class="size-16 text-muted-foreground/50" aria-label="No picture" />
+                            </div>
+                        {/if}
                     </Card.Root>
                     
                     {#if char.gallery_images && char.gallery_images.length > 1}
