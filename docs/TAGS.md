@@ -10,7 +10,7 @@ builds the registry from this table and a FabaForge `figures.csv`.
 
 Pictures come from `scripts/covers.json`: links to the product photos on [myfaba.it](https://www.myfaba.it),
 matched by SKU or name. The photos belong to FABA and are not stored in this repo. Figures
-that the shop no longer lists have no picture.
+that the shop no longer lists use `static/no-picture.png`.
 
 |  ID  | Language        | Figure Name                                                          | SKU      | NFC Tag Data   |
 | ---- | --------------- | -------------------------------------------------------------------- | -------- |----------------|

@@ -14,6 +14,9 @@ from pathlib import Path
 # Pictures by character id, cover first. Links to the product photos on myfaba.it.
 COVERS = json.loads(Path(__file__).with_name("covers.json").read_text(encoding="utf-8"))
 
+# For figures without a photo. Older OpenFable versions crash on entries with no picture at all.
+NO_PICTURE = "https://raw.githubusercontent.com/dolcetheleche/openfableplus/main/static/no-picture.png"
+
 ROW = re.compile(
     r"^\|\s*(\d{4})\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*([^|]*?)\s*\|\s*(\d{14})\s*\|"
 )
@@ -77,12 +80,12 @@ def main():
         if wanted and fid not in wanted:
             continue
         char_id = f"faba-{fid}-{slug(lang)}"
-        images = COVERS.get(char_id, [])
+        images = COVERS.get(char_id, [NO_PICTURE])
         characters.append({
             "id": char_id,
             "name": e["name"],
             "description": f"FABA figure {fid} ({lang}). SKU: {e['sku'] or 'n/a'}",
-            **({"preview_image": images[0]} if images else {}),
+            "preview_image": images[0],
             "gallery_images": images,
             "nfc_payload": e["payload"],
             "models_3d": [],
@@ -94,7 +97,7 @@ def main():
     registry = {
         "meta": {
             "name": "FABA Figures (merged)",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "maintainer": "dolcetheleche",
         },
         "characters": characters,
