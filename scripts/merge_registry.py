@@ -84,7 +84,7 @@ def main():
         characters.append({
             "id": char_id,
             "name": e["name"],
-            "description": f"FABA figure {fid} ({lang}). SKU: {e['sku'] or 'n/a'}",
+            "description": f"FABA figure {fid} ({lang})" + (f". SKU: {e['sku']}" if e["sku"] else ""),
             "preview_image": images[0],
             "gallery_images": images,
             "nfc_payload": e["payload"],
@@ -97,7 +97,7 @@ def main():
     registry = {
         "meta": {
             "name": "FABA Figures (merged)",
-            "version": "1.2.0",
+            "version": "1.2.1",
             "maintainer": "dolcetheleche",
         },
         "characters": characters,

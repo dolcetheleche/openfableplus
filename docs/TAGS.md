@@ -5,7 +5,7 @@ The **NFC Tag Data** column contains the NDEF text record to write onto the tag:
 for details on compatible chips and writing tools.
 
 Source: [wansors/myfaba-hacks](https://github.com/wansors/myfaba-hacks/blob/main/TAGS.md) (GPL-3.0).
-Missing SKUs were added from the product list on [myfaba.it](https://www.myfaba.it).
+Missing SKUs were added from the FABA shops (myfaba.it, .fr, .es) and, for Dutch figures, from Dutch toy shops.
 The app itself reads [registry.json](../static/registry.json), not this file. `scripts/merge_registry.py`
 builds the registry from this table and a FabaForge `figures.csv`.
 
@@ -180,53 +180,53 @@ that the shop no longer lists use `static/no-picture.png`.
 | 0189 | Italian         | Lilo e Stitch                                                        | DSR11911 | 02190530018900 |
 | 0190 | Neutral         | FABA·ME white                                                        |          | 02190530019000 |
 | 0191 | Italian         | FABA•ME Banana                                                       | DBR50001 | 02190530019100 |
-| 0191 | Spanish         | FABA•ME Plátano                                                      |          | 02190530019100 |
+| 0191 | Spanish         | FABA•ME Plátano                                                      | DBE50001 | 02190530019100 |
 | 0192 | Italian         | FABA•ME Pesca                                                        | DBR50001 | 02190530019200 |
-| 0192 | Spanish         | FABA•ME Melocotón                                                    |          | 02190530019200 |
+| 0192 | Spanish         | FABA•ME Melocotón                                                    | DBE50001 | 02190530019200 |
 | 0193 | Italian         | FABA•ME Menta                                                        | DBR50002 | 02190530019300 |
 | 0194 | Italian         | FABA•ME Fragola                                                      | DBR50002 | 02190530019400 |
 | 0195 | Italian         | FABA•ME Prato                                                        |          | 02190530019500 |
 | 0196 | Italian         | FABA•ME Lavanda                                                      |          | 02190530019600 |
 | 0198 | Neutral         | FABA·ME red                                                          | FFR50002 | 02190530019800 |
-| 0198 | Spanish         | FABA•ME Rojo                                                         |          | 02190530019800 |
+| 0198 | Spanish         | FABA•ME Rojo                                                         | FFL50001 | 02190530019800 |
 | 0199 | Neutral         | FABA·ME Blue                                                         | FFR50001 | 02190530019900 |
 | 0200 | French          | Les trois petits cochons                                             | FFF10002 | 02190530020000 |
 | 0201 | French          | Le Chat bottè et une autre histoire                                  | FFF10001 | 02190530020100 |
 | 0202 | French          | Le Petit Chaperon rouge                                              | FFF10003 | 02190530020200 |
 | 0203 | French          | Chants de Noël                                                       | FFF30002 | 02190530020300 |
-| 0204 | French          | Let's sing together                                                  |          | 02190530020400 |
+| 0204 | French          | Let's sing together                                                  | FFF30003 | 02190530020400 |
 | 0205 | French          | Chantez et apprenez avec nous                                        | FFF40001 | 02190530020500 |
 | 0206 | French          | Marcher dans le monde                                                | FFF30001 | 02190530020600 |
 | 0207 | French          | Le Gruffalo                                                          | FFF14501 | 02190530020700 |
 | 0208 | French          | Petit Gruffalo                                                       |          | 02190530020800 |
 | 0209 | French          | La sorcière dans les airs                                            | FFF14503 | 02190530020900 |
 | 0211 | French          | Les Chansons des Animaux                                             | FFF30004 | 02190530021100 |
-| 0212 | French          | Les câlins avant de dormir                                           |          | 02190530021200 |
+| 0212 | French          | Les câlins avant de dormir                                           | FFF30005 | 02190530021200 |
 | 0213 | French          | La petite Sirène                                                     | FFF10005 | 02190530021300 |
 | 0214 | French          | Aladin et une autre histoire                                         | FFF10006 | 02190530021400 |
 | 0215 | French          | Cendrillon et une autre histoire                                     | FFF10007 | 02190530021500 |
 | 0216 | French          | Contes de Noël                                                       | FFF10008 | 02190530021600 |
 | 0217 | French          | La licorne fantastique                                               | FFF40002 | 02190530021700 |
-| 0218 | French          | Douces symphonies de Mozart                                          |          | 02190530021800 |
+| 0218 | French          | Douces symphonies de Mozart                                          | FFF30006 | 02190530021800 |
 | 0219 | French          | Le petit chanteur Nino                                               | FFF30007 | 02190530021900 |
 | 0220 | French          | Blanche Neige et une autre histoire                                  | FFF10011 | 02190530022000 |
 | 0221 | French          | Alice et une autre histoire                                          | FFF10012 | 02190530022100 |
 | 0222 | French          | Chansons pour danser                                                 | FFF30009 | 02190530022200 |
 | 0223 | French          | Joue et chante                                                       | FFF30010 | 02190530022300 |
 | 0224 | French          | Yoga pour les petits                                                 | FFF40003 | 02190530022400 |
-| 0225 | French          | Blanche Nuit                                                         |          | 02190530022500 |
+| 0225 | French          | Blanche Nuit                                                         | FFF30012 | 02190530022500 |
 | 0226 | French          | Snoopy histoires de 5 minutes                                        | FFF14701 | 02190530022600 |
 | 0227 | French          | Chansons au bord de l'eau                                            | FFF30008 | 02190530022700 |
 | 0228 | French          | Peter Pan et une autre histoire                                      | FFF10009 | 02190530022800 |
 | 0229 | French          | Joyeux Anniversaire !                                                | FFF30011 | 02190530022900 |
 | 0230 | French          | Le livre de la jungle et une autre histoire                          | FFF10010 | 02190530023000 |
 | 0232 | French          | Monsieur Bout-de-Bois                                                | FFF14504 | 02190530023200 |
-| 0233 | French          | Musique classique au piano                                           |          | 02190530023300 |
+| 0233 | French          | Musique classique au piano                                           | FFF30013 | 02190530023300 |
 | 0234 | French          | Les aventures de Pinocchio                                           | FFF10014 | 02190530023400 |
-| 0235 | French          | Musique africaine                                                    |          | 02190530023500 |
+| 0235 | French          | Musique africaine                                                    | FFF30015 | 02190530023500 |
 | 0236 | French          | Pleine consience pour les petits                                     | FFF40004 | 02190530023600 |
 | 0237 | French          | Poulette Petit Pois                                                  | FFF15101 | 02190530023700 |
-| 0238 | French          | C'est parti, happy English !                                         |          | 02190530023800 |
+| 0238 | French          | C'est parti, happy English !                                         | FFF40006 | 02190530023800 |
 | 0239 | French          | Lily et Petit Dragon - Apprenons la politesse                        | FFF40005 | 02190530023900 |
 | 0240 | French          | Maître Gorille et ses comptines                                      | FFF30016 | 02190530024000 |
 | 0241 | French          | Aujourd'hui c'est moi qui cuisine ! - Les histoires de tonton Albert | CVF10001 | 02190530024100 |
@@ -234,17 +234,17 @@ that the shop no longer lists use `static/no-picture.png`.
 | 0243 | French          | Jacques l'ours insomniaque                                           | BKF10002 | 02190530024300 |
 | 0244 | French          | Histoires du soir                                                    | FFF10015 | 02190530024400 |
 | 0245 | French          | Agathe et la voix de l'eau                                           |          | 02190530024500 |
-| 0246 | French          | Musique latino-américaine                                            |          | 02190530024600 |
+| 0246 | French          | Musique latino-américaine                                            | FFF30017 | 02190530024600 |
 | 0247 | French          | Hot Wheels – L’attaque des dinos                                     | FFF15602 | 02190530024700 |
 | 0248 | French          | Barbie – Les meilleures amies                                        | FFF15601 | 02190530024800 |
 | 0249 | French          | Les plus belles histoires de Martine                                 | FFF15401 | 02190530024900 |
 | 0250 | French          | Sophie et le vélo magique                                            | FFF15501 | 02190530025000 |
 | 0253 | French          | Le Magicien d'Oz                                                     |          | 02190530025300 |
 | 0254 | French          | Olympe et l'Esprit sportif                                           | FFF10017 | 02190530025400 |
-| 0257 | French          | Au rythme du jazz                                                    |          | 02190530025700 |
+| 0257 | French          | Au rythme du jazz                                                    | FFF30018 | 02190530025700 |
 | 0258 | French          | Sam le pompier - Les héros en action !                               | FFF15603 | 02190530025800 |
 | 0259 | French          | Thomas et ses amis - Tous en avant !                                 | FFF15604 | 02190530025900 |
-| 0260 | French          | A day with Olivia - Écoutez et apprenez                              |          | 02190530026000 |
+| 0260 | French          | A day with Olivia - Écoutez et apprenez                              | FFF10018 | 02190530026000 |
 | 0261 | French          | Au dodo, mon Oscar !                                                 | FFF10019 | 02190530026100 |
 | 0262 | French          | La farandole des animaux                                             | FFF30020 | 02190530026200 |
 | 0263 | French          | Un jour en musique                                                   | FFF30021 | 02190530026300 |
@@ -258,15 +258,15 @@ that the shop no longer lists use `static/no-picture.png`.
 | 0271 | French          | Célébrons Halloween                                                  |          | 02190530027100 |
 | 0272 | French          | Noël                                                                 |          | 02190530027200 |
 | 0273 | French          | Unique comme Léo                                                     | FFF10020 | 02190530027300 |
-| 0274 | French          | Chantez en anglais avec Daisy Dot                                    |          | 02190530027400 |
-| 0275 | French          | Passion rock'n'roll                                                  |          | 02190530027500 |
+| 0274 | French          | Chantez en anglais avec Daisy Dot                                    | FFF30022 | 02190530027400 |
+| 0275 | French          | Passion rock'n'roll                                                  | FFF30024 | 02190530027500 |
 | 0276 | French          | À la découverte des émotions                                         | FFF10021 | 02190530027600 |
 | 0277 | French          | Câlins complices avec Marta                                          | FFF10022 | 02190530027700 |
 | 0278 | French          | Momo, Flip et le sauvetage de la tortue                              | BKF10004 | 02190530027800 |
 | 0279 | French          | Grandir en chansons                                                  | FFF30028 | 02190530027900 |
 | 0280 | French          | Milo et le grand tournoi de foot                                     | FFF10024 | 02190530028000 |
 | 0281 | French          | Tout danse avec Léa                                                  | FFF10025 | 02190530028100 |
-| 0282 | French          | Dors bien, ma petite étoile                                          |          | 02190530028200 |
+| 0282 | French          | Dors bien, ma petite étoile                                          | FFF30029 | 02190530028200 |
 | 0284 | French          | Les chansons de Pocoyo                                               | FFF36601 | 02190530028400 |
 | 0285 | French          | Zébulon et Zébulon et les médecins volants                           | FFF14505 | 02190530028500 |
 | 0300 | French          | Le festival des chansons [fr]                                        |          | 02190530030000 |
@@ -280,15 +280,15 @@ that the shop no longer lists use `static/no-picture.png`.
 | 0407 | Spanish         | Los tres Cerditos y otro cuento                                      | FFE10002 | 02190530040700 |
 | 0408 | Spanish         | Caperucita Roja y otro cuento                                        | FFE10006 | 02190530040800 |
 | 0409 | Spanish         | Dando saltos por el mundo                                            | FFL30005 | 02190530040900 |
-| 0410 | Spanish         | El Grúfalo                                                           |          | 02190530041000 |
+| 0410 | Spanish         | El Grúfalo                                                           | FFE14501 | 02190530041000 |
 | 0411 | Spanish         | Las aventuras de Pinocho                                             | FFE10004 | 02190530041100 |
 | 0412 | Spanish         | Canta y baila con Nino                                               | FFL30006 | 02190530041200 |
 | 0413 | Spanish         | Aladino y la lámpara maravillosa                                     | FFE10005 | 02190530041300 |
 | 0414 | Spanish         | Baby yoga                                                            | FFE40001 | 02190530041400 |
 | 0415 | Spanish         | Gallina Pintadita                                                    | FFE15101 | 02190530041500 |
-| 0416 | Spanish         | English! Canta y aprende                                             |          | 02190530041600 |
+| 0416 | Spanish         | English! Canta y aprende                                             | FFE40002 | 02190530041600 |
 | 0417 | Spanish         | Lily y Dragoncito – Enseñando buenos modales                         | FFE40003 | 02190530041700 |
-| 0418 | Spanish         | La Sirenita y otro cuento                                            |          | 02190530041800 |
+| 0418 | Spanish         | La Sirenita y otro cuento                                            | FFE10007 | 02190530041800 |
 | 0419 | Catalan         | Canta i balla                                                        | FFE30001 | 02190530041900 |
 | 0420 | Catalan         | Sant Jordi i un altre conte                                          | FFE10009 | 02190530042000 |
 | 0421 | Catalan         | Cançons populars per a infants                                       | FFE30002 | 02190530042100 |
@@ -299,15 +299,15 @@ that the shop no longer lists use `static/no-picture.png`.
 | 0427 | Spanish         | Berto el oso despierto                                               | BKE10002 | 02190530042700 |
 | 0428 | Spanish         | Cuentos con beso para las buenas noches                              | FFE10008 | 02190530042800 |
 | 0429 | Spanish         | Ágata y la voz del agua                                              |          | 02190530042900 |
-| 0430 | Spanish         | Latinoamérica en música                                              |          | 02190530043000 |
+| 0430 | Spanish         | Latinoamérica en música                                              | FFE30003 | 02190530043000 |
 | 0431 | Spanish         | Hot Wheels – Dinosaurios al ataque                                   | FFE15602 | 02190530043100 |
 | 0432 | Spanish         | Barbie – Mejores amigas                                              | FFE15601 | 02190530043200 |
 | 0435 | Spanish         | El Mago de Oz                                                        |          | 02190530043500 |
-| 0436 | Spanish         | Música clásica de piano                                              |          | 02190530043600 |
+| 0436 | Spanish         | Música clásica de piano                                              | FFE30004 | 02190530043600 |
 | 0438 | Spanish         | El rock de Romeo                                                     | FFE30005 | 02190530043800 |
 | 0439 | Spanish         | Colarroja se hace mayor                                              | FFE10011 | 02190530043900 |
 | 0440 | Spanish         | Thomas y sus amigos - ¡A todo vapor!                                 | FFE15603 | 02190530044000 |
-| 0441 | Spanish         | A day with Olivia - Escucha y aprende                                |          | 02190530044100 |
+| 0441 | Spanish         | A day with Olivia - Escucha y aprende                                | FFE10012 | 02190530044100 |
 | 0442 | Spanish         | Cuenta atrás para Navidad                                            | FFE10013 | 02190530044200 |
 | 0443 | Spanish         | ¡Todos a dormir con Óscar!                                           | FFE10014 | 02190530044300 |
 | 0444 | Spanish         | Canta y salta con Camila                                             | FFE30007 | 02190530044400 |
@@ -322,9 +322,9 @@ that the shop no longer lists use `static/no-picture.png`.
 | 0453 | Spanish         | Celebramos Halloween                                                 |          | 02190530045300 |
 | 0454 | Spanish         | Navidad                                                              |          | 02190530045400 |
 | 0455 | Spanish         | Único como Leo                                                       | FFE10015 | 02190530045500 |
-| 0456 | Spanish         | Canta en inglés con Daisy Dot                                        |          | 02190530045600 |
+| 0456 | Spanish         | Canta en inglés con Daisy Dot                                        | FFE30008 | 02190530045600 |
 | 0457 | Spanish         | Las canciones de CoComelon                                           | FFE35801 | 02190530045700 |
-| 0459 | Spanish         | ¡A todo rock'n'roll!                                                 |          | 02190530045900 |
+| 0459 | Spanish         | ¡A todo rock'n'roll!                                                 | FFE30010 | 02190530045900 |
 | 0460 | Spanish         | Frozen El reino del hielo                                            | DSE11901 | 02190530046000 |
 | 0461 | Spanish         | El rey leon                                                          | DSE11902 | 02190530046100 |
 | 0462 | Spanish         | Wish El poder de los deseos                                          | DSE11903 | 02190530046200 |
@@ -349,7 +349,7 @@ that the shop no longer lists use `static/no-picture.png`.
 | 0487 | Spanish         | Mulan                                                                | DSE11910 | 02190530048700 |
 | 0488 | Spanish         | Lilo y Stitch                                                        | DSE11911 | 02190530048800 |
 | 0489 | Spanish         | Vaiana                                                               | DSE11912 | 02190530048900 |
-| 0490 | Spanish         | Duerme, duerme estrellita                                            |          | 02190530049000 |
+| 0490 | Spanish         | Duerme, duerme estrellita                                            | FFE30018 | 02190530049000 |
 | 0491 | Spanish         | Las canciones de Pocoyó                                              | FFE36601 | 02190530049100 |
 | 0493 | Spanish         | Rexi y los misterios de la naturaleza                                | FFE10023 | 02190530049300 |
 | 0494 | Catalan         | Els tres porquets i un altre conte                                   | FFE10024 | 02190530049400 |
@@ -371,16 +371,16 @@ that the shop no longer lists use `static/no-picture.png`.
 | 0711 | Italian         | Toy Story                                                            | DSR11914 | 02190530071100 |
 | 0718 | Italian         | Tommy topo canterino                                                 |          | 02190530071800 |
 | 0719 | Italian         | Canta con Zoey!                                                      |          | 02190530071900 |
-| 1016 | Dutch           | Faba•Me Rood                                                         |          | 02190530101600 |
-| 1017 | Dutch           | Klassieke pianomuziek                                                |          | 02190530101700 |
-| 1018 | Dutch           | Rustige symfonieën van Mozart                                        |          | 02190530101800 |
-| 1019 | Dutch           | Zachte slaapliedjes                                                  |          | 02190530101900 |
+| 1016 | Dutch           | Faba•Me Rood                                                         | FFN50001 | 02190530101600 |
+| 1017 | Dutch           | Klassieke pianomuziek                                                | FFN30000 | 02190530101700 |
+| 1018 | Dutch           | Rustige symfonieën van Mozart                                        | FFN30001 | 02190530101800 |
+| 1019 | Dutch           | Zachte slaapliedjes                                                  | FFN30002 | 02190530101900 |
 | 1020 | Dutch           | Zing mee met Pepper                                                  | FFN30003 | 02190530102000 |
 | 1021 | Dutch           | Dierenliedjes                                                        | FFN30004 | 02190530102100 |
-| 1022 | Dutch           | Zing mee in het Engels met Daisy Dot                                 |          | 02190530102200 |
-| 1023 | Dutch           | Engelse kerstliedjes                                                 |          | 02190530102300 |
-| 1024 | Dutch           | Doe mee met de rock’n’roll!                                          |          | 02190530102400 |
-| 1025 | Dutch           | Charlie's Engelse Liedjes                                            |          | 02190530102500 |
+| 1022 | Dutch           | Zing mee in het Engels met Daisy Dot                                 | FFN30005 | 02190530102200 |
+| 1023 | Dutch           | Engelse kerstliedjes                                                 | FFN30006 | 02190530102300 |
+| 1024 | Dutch           | Doe mee met de rock’n’roll!                                          | FFN30007 | 02190530102400 |
+| 1025 | Dutch           | Charlie's Engelse Liedjes                                            | FFN30008 | 02190530102500 |
 | 1027 | Dutch           | PAW Patrol: Chase                                                    | FFN15302 | 02190530102700 |
 | 1028 | Dutch           | PAW Patrol Skye                                                      | FFN15303 | 02190530102800 |
 | 1029 | Dutch           | De drie kleine biggetjes en nog een verhaal                          | FFN10000 | 02190530102900 |
