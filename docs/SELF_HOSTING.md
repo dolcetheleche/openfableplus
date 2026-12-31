@@ -4,6 +4,18 @@ OpenFable runs entirely in the browser. The server only delivers the app;
 registries and characters are stored in each browser, so there is nothing to
 back up on the server and no data shared between devices.
 
+## Proxmox (LXC container)
+
+Run in the Proxmox host shell. It asks a few questions, creates the container
+and starts the app:
+
+```bash
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/dolcetheleche/proxmox-scripts/main/ct/openfable.sh)"
+```
+
+To update, run `update` in the container's console. More in
+[proxmox-scripts](https://github.com/dolcetheleche/proxmox-scripts#openfable).
+
 ## Docker
 
 ```bash

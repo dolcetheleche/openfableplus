@@ -2,7 +2,7 @@
 
 OpenFable is a decentralized Progressive Web App (PWA) designed for managing custom audio characters and writing their data to NFC tags. It allows users to discover, collect, and interact with characters from various registries.
 
-> **OpenFable Plus fork:** adds self-hosting with Docker. See
+> **OpenFable Plus fork:** adds self-hosting on Proxmox or with Docker. See
 > [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md). Known FABA figure IDs and NFC
 > codes are listed in [docs/TAGS.md](docs/TAGS.md).
 
