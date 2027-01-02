@@ -21,6 +21,10 @@ ROW = re.compile(
     r"^\|\s*(\d{4})\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*([^|]*?)\s*\|\s*(\d{14})\s*\|"
 )
 
+# Figures from jagovillora/fabada-musical (mostly Spanish and English). Only those whose
+# figure number is not listed yet are added; for the others they can supply a picture.
+EXTRA = Path(__file__).with_name("extra_figures.json")
+
 
 def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
@@ -58,6 +62,31 @@ def load_csv(path):
     return out
 
 
+def add_extra(characters):
+    by_figure = {}
+    for c in characters:
+        by_figure.setdefault(c["nfc_payload"][8:12], []).append(c)
+    for e in json.loads(EXTRA.read_text(encoding="utf-8")):
+        fid, lang, image = e["figure"], e["language"], e["image"]
+        known = by_figure.get(fid)
+        if known:
+            for c in known:
+                if image and c["preview_image"] == NO_PICTURE:
+                    c["preview_image"], c["gallery_images"] = image, [image]
+            continue
+        images = [image] if image else [NO_PICTURE]
+        characters.append({
+            "id": f"faba-{fid}-{slug(lang)}",
+            "name": e["name"],
+            "description": f"FABA figure {fid} ({lang})" + (f". SKU: {e['sku']}" if e["sku"] else ""),
+            "preview_image": images[0],
+            "gallery_images": images,
+            "nfc_payload": payload_for(fid),
+            "models_3d": [],
+        })
+    characters.sort(key=lambda c: c["id"])
+
+
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
@@ -91,13 +120,16 @@ def main():
             "models_3d": [],
         })
 
+    if not wanted:
+        add_extra(characters)
+
     print(f"Entries: {len(characters)} (CSV-only added: {', '.join(added) or 'none'})",
           file=sys.stderr)
 
     registry = {
         "meta": {
             "name": "FABA Figures (merged)",
-            "version": "1.2.1",
+            "version": "1.3.0",
             "maintainer": "dolcetheleche",
         },
         "characters": characters,
