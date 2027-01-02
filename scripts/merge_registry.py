@@ -87,6 +87,22 @@ def add_extra(characters):
     characters.sort(key=lambda c: c["id"])
 
 
+def add_tags(characters):
+    """Language, type and collection, used by the filters of the web app."""
+    extra = {e["figure"]: e for e in json.loads(EXTRA.read_text(encoding="utf-8"))}
+    for c in characters:
+        _, fid, language = c["id"].split("-", 2)
+        e = extra.get(fid, {})
+        c["language"] = "/".join(part.capitalize() for part in language.split("-"))
+        c["type"] = e.get("type", "Audio character")
+        c["collection"] = e.get("collection", "FABA")
+        # Only known for the same language edition
+        if e.get("language") == c["language"]:
+            for key, field in (("duration", "duration"), ("age", "age"), ("tracks", "track_count")):
+                if e.get(key):
+                    c[field] = e[key]
+
+
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
@@ -122,6 +138,7 @@ def main():
 
     if not wanted:
         add_extra(characters)
+    add_tags(characters)
 
     print(f"Entries: {len(characters)} (CSV-only added: {', '.join(added) or 'none'})",
           file=sys.stderr)
@@ -129,7 +146,7 @@ def main():
     registry = {
         "meta": {
             "name": "FABA Figures (merged)",
-            "version": "1.3.1",
+            "version": "1.5.0",
             "maintainer": "dolcetheleche",
         },
         "characters": characters,

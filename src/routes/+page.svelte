@@ -2,6 +2,7 @@
 	import { createQuery } from '@tanstack/svelte-query';
 	import { db } from '$lib/db';
 	import type { Character } from '$lib/schemas';
+	import { characterFacts, figureCode } from '$lib/utils';
 	import { Button } from '$lib/components/ui/button';
 	import * as Card from '$lib/components/ui/card';
 	import { Image } from '@unpic/svelte';
@@ -19,18 +20,47 @@
 		queryFn: db.getAllCharacters
 	}));
 
+	const filterLabels = { language: 'Language', type: 'Type', collection: 'Collection' } as const;
+	type FilterKey = keyof typeof filterLabels;
+	const filterKeys = Object.keys(filterLabels) as FilterKey[];
+	// Empty means "All"
+	let filters = $state<Record<FilterKey, string>>({ language: '', type: '', collection: '' });
+
+	const sortLabels = { code: 'Code', az: 'A → Z', za: 'Z → A', newest: 'Newest' } as const;
+	type Sort = keyof typeof sortLabels;
+	let sort = $state<Sort>('code');
+
+	const options = (key: FilterKey) =>
+		[...new Set((characters.data || []).map((c) => c[key]).filter((v): v is string => !!v))].sort();
+
+	const activeFilters = $derived(filterKeys.filter((key) => filters[key]).length);
+	const clearFilters = () => {
+		searchQuery = '';
+		for (const key of filterKeys) filters[key] = '';
+	};
+
+	// Ignores case and accents, so "pequeno" finds "Pequeño"
+	const normalize = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+	const time = (c: Character) => (c.created_at ? new Date(c.created_at).getTime() : 0);
+
+	const compare: Record<Sort, (a: Character, b: Character) => number> = {
+		code: (a, b) => (figureCode(a) || '~').localeCompare(figureCode(b) || '~'),
+		az: (a, b) => a.name.localeCompare(b.name),
+		za: (a, b) => b.name.localeCompare(a.name),
+		newest: (a, b) => time(b) - time(a)
+	};
+
 	// Derived state for filtering and sorting
-	const filteredCharacters = $derived(
-		(characters.data || [])
-			.filter((c) =>
-				c.name.toLowerCase().includes(searchQuery.toLowerCase())
+	const filteredCharacters = $derived.by(() => {
+		const query = normalize(searchQuery.trim());
+		return (characters.data || [])
+			.filter(
+				(c) =>
+					normalize([c.name, figureCode(c), c.collection].join(' ')).includes(query) &&
+					filterKeys.every((key) => !filters[key] || c[key] === filters[key])
 			)
-			.sort((a, b) => {
-				const dateA = a.created_at ? new Date(a.created_at).getTime() : 0;
-				const dateB = b.created_at ? new Date(b.created_at).getTime() : 0;
-				return dateB - dateA;
-			})
-	);
+			.sort(compare[sort]);
+	});
 
     // Group items into rows
     const rows = $derived.by(() => {
@@ -78,11 +108,53 @@
                 <Search class="size-5 text-muted-foreground" />
                 <input 
                     type="search" 
-                    placeholder="Search characters..." 
+                    placeholder="Search by name, code or collection..." 
                     bind:value={searchQuery} 
                     class="flex-1 bg-transparent border-none outline-none text-base placeholder:text-muted-foreground"
                 />
             </div>
+			{#snippet chip(label: string, active: boolean, select: () => void)}
+				<button
+					type="button"
+					aria-pressed={active}
+					onclick={select}
+					class="rounded-full border px-3 py-1 text-sm transition-colors {active
+						? 'border-transparent bg-brand-indigo text-white'
+						: 'border-border bg-surface hover:bg-muted'}"
+				>
+					{label}
+				</button>
+			{/snippet}
+
+			<div class="space-y-3">
+				{#each filterKeys as key (key)}
+					{#if options(key).length > 0}
+						<div class="flex flex-wrap items-center gap-2" role="group" aria-label={filterLabels[key]}>
+							<span class="w-24 text-sm text-muted-foreground">{filterLabels[key]}</span>
+							{@render chip('All', !filters[key], () => (filters[key] = ''))}
+							{#each options(key) as option (option)}
+								{@render chip(option, filters[key] === option, () => (filters[key] = option))}
+							{/each}
+						</div>
+					{/if}
+				{/each}
+				<div class="flex flex-wrap items-center gap-2" role="group" aria-label="Sort">
+					<span class="w-24 text-sm text-muted-foreground">Sort</span>
+					{#each Object.entries(sortLabels) as [value, label] (value)}
+						{@render chip(label, sort === value, () => (sort = value as Sort))}
+					{/each}
+				</div>
+				<div class="flex items-center gap-3 text-sm text-muted-foreground">
+					<span>
+						{filteredCharacters.length} shown{activeFilters
+							? ` · ${activeFilters} ${activeFilters === 1 ? 'filter' : 'filters'}`
+							: ''}
+					</span>
+					{#if searchQuery || activeFilters}
+						<button type="button" class="underline" onclick={clearFilters}>Clear</button>
+					{/if}
+				</div>
+			</div>
         </div>
 	
 		{#if characters.isLoading}
@@ -132,6 +204,17 @@
 							</div>
 							<Card.Content class="p-4 relative">
 								<h3 class="font-bold text-lg truncate group-hover:text-brand-indigo transition-colors">{character.name}</h3>
+								{#if figureCode(character)}
+									<p class="mt-1 font-mono text-xs text-brand-indigo">{figureCode(character)}</p>
+								{/if}
+								{#if character.language || character.type}
+									<p class="mt-1 truncate text-xs text-muted-foreground">
+										{[character.language, character.type].filter(Boolean).join(' · ')}
+									</p>
+								{/if}
+								{#if characterFacts(character)}
+									<p class="truncate text-xs text-muted-foreground">{characterFacts(character)}</p>
+								{/if}
 							</Card.Content>
 						</Card.Root>
 					</a>

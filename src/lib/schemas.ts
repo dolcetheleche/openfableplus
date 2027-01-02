@@ -22,6 +22,12 @@ export const CharacterSchema = z.object({
 	audio_zip_url: z.url().optional(),
 	models_3d: z.array(Model3DSchema).optional().default([]),
 	nfc_payload: z.string().optional(),
+	language: z.string().optional(),
+	type: z.string().optional(),
+	collection: z.string().optional(),
+	duration: z.string().optional(),
+	age: z.string().optional(),
+	track_count: z.number().int().positive().optional(),
 	registry_url: z.url().optional()
 });
 

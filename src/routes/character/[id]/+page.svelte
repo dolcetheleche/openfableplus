@@ -9,7 +9,7 @@
 	import { useNFC } from '$lib/hooks/useNFC.svelte';
     import * as Card from '$lib/components/ui/card';
 	import { toast } from 'svelte-sonner';
-    import { cn } from '$lib/utils';
+    import { cn, characterFacts } from '$lib/utils';
     import { createMutation, useQueryClient } from '@tanstack/svelte-query';
     import { goto } from '$app/navigation';
 	import AudioPlayer from '$lib/components/AudioPlayer.svelte';
@@ -176,6 +176,9 @@
                 <div class="space-y-6">
                     <div>
                         <h1 class="text-4xl font-extrabold tracking-tight">{char.name}</h1>
+                        {#if characterFacts(char)}
+                            <p class="mt-2 text-sm font-medium">{characterFacts(char)}</p>
+                        {/if}
                         <p class="text-lg text-muted-foreground mt-4 leading-relaxed">{char.description || 'No description available.'}</p>
                     </div>
 
