@@ -42,7 +42,7 @@ export default defineConfig({
 				runtimeCaching: [
 					{
 						urlPattern: /^https:\/\/raw\.githubusercontent\.com\/.*/i,
-						handler: 'StaleWhileRevalidate',
+						handler: 'NetworkFirst',
 						options: {
 							cacheName: 'registry-data',
 							expiration: {
