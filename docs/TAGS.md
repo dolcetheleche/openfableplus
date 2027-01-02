@@ -12,7 +12,7 @@ builds the registry from this table and a FabaForge `figures.csv`.
 The registry also contains the figures of
 [jagovillora/fabada-musical](https://github.com/jagovillora/fabada-musical) that this table lacks, mostly
 Spanish and English ones (`scripts/extra_figures.json`). That repository has no license; only figure numbers,
-names, SKUs and links to the shop photos are used.
+names, SKUs and links to product photos (myfaba, DeAgostini, Salvat) are used.
 
 Pictures come from `scripts/covers.json`: links to the product photos on [myfaba.it](https://www.myfaba.it),
 matched by SKU or name. The photos belong to FABA and are not stored in this repo. Figures
